@@ -46,3 +46,6 @@ ignore:
 
   - projectID: 252042
     reason: "PaintingSelGUI runs under the same projectid as a newer mod that is not the same (morepaintings)"
+
+  - projectID: 622862
+    reason: "Next version of contentcreator introduced ParticleCustom which complains in chat on dedicated servers"
