@@ -26,7 +26,7 @@ val craftingingredients = [
     "srparasites:bone"
 ] as string[];
 
-val bloodtear = "item.contenttweaker.blood_tear";
+val bloodtear = "contenttweaker:blood_tear";
 
 events.onEntityLivingDeathDrops(function(event as EntityLivingDeathDropsEvent) {
 	if(isNull(event.entity)) return;
