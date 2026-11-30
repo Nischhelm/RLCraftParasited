@@ -1,4 +1,5 @@
 import crafttweaker.entity.IEntityItem;
+import crafttweaker.item.IItemStack;
 import crafttweaker.event.EntityLivingDeathDropsEvent;
 import crafttweaker.event.LivingExperienceDropEvent;
 
@@ -28,6 +29,9 @@ val craftingingredients = [
 
 val bloodtear = "contenttweaker:blood_tear";
 
+val doubleDropDim = 66;
+val doubleDropChance = 0.5;
+
 events.onEntityLivingDeathDrops(function(event as EntityLivingDeathDropsEvent) {
 	if(isNull(event.entity)) return;
 	if(isNull(event.entity.definition)) return;
@@ -40,17 +44,24 @@ events.onEntityLivingDeathDrops(function(event as EntityLivingDeathDropsEvent) {
     val rng = event.entity.world.random;
 
     var itemsToKeep as IEntityItem[] = [];
+    var extraDrops as IItemStack[] = [];
     for  item in event.drops {
         val dropName = item.item.definition.id;
         if(lurecomponents has dropName) itemsToKeep += item; //keep lures
         else if(craftingingredients has dropName || (bloodtear == dropName && !isOverworld)){
-            if(rng.nextFloat() < craftingIngredientChance) 
+            if(rng.nextFloat() < craftingIngredientChance) {
                 itemsToKeep += item; //keep
+                if(dimId == doubleDropDim && craftingingredients has dropName && rng.nextFloat() < doubleDropChance)
+                    extraDrops += item.item; //drop twice
+            }
         }
         else if(bloodtear != dropName)
             itemsToKeep += item; //remove blood tears entirely in overworld, keep anything else
     }
     event.drops = itemsToKeep;
+    for stack in extraDrops {
+        event.addItem(stack);
+    }
 });
 
 events.onLivingExperienceDrop(function(event as LivingExperienceDropEvent) {
