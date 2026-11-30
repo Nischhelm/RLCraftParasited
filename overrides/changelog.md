@@ -21,6 +21,7 @@ Mods
         added anti-lures
         added infested beds (in end flipped castles)
         added bookwyrm in a bucket
+        unified lyca, ebwiz and trinkets mana to just use trinkets mana
         made despawning work by horizontal distance only. fixes skybases being safe from evolution progression
         made BS arrow recovery return the arrow type that was used
         fixed boat break on fall
@@ -30,11 +31,16 @@ Mods
         fixed enchantertools jei info pages not showing anymore
         fixed brewing stand shiftclick
         allowed inkwells to hold more than one enchant, even upgraded potentials
+        allowed to update betterquesting quests automatically
+        bountifulbaubles +atkdmg modifiers are now +dmg modifiers (all player damage)
+        added way to modify/add levelup skills/pages/classes
     Updated SRPMixins
         added Source Dimension
         registered adaptation reset recipe in JEI
         fixed tyrant and other variants getting double stat increase
         show point change directly in overlast HUD (might remove if everyone hates it)
+        no more running around nexus lol
+        fixed colony hp bonus not getting fully healed
     Updated Gibbed
         flesh texture on cut body parts
     Updated PotionControl
@@ -49,7 +55,7 @@ Mods
         enabled weapon enchantment interaction with lyca projectiles+attacks (for your pets with weapons i guess...)
         repulsion disables champions vortex (thats for you tawsi ig)
         fixed lyca fluid interactions with vanilla fluids
-    Updated JEI, ZenUtils, MB2FB, AtlasLib, OceanicExpanse, FermiumBooter, AAAM, VCFix, BetterSnowVillages, ScalingHealthIssues, SillyArmorRender, ArrowAccuracy
+    Updated JEI, ZenUtils, MB2FB, AtlasLib, OceanicExpanse, FermiumBooter, AAAM, VCFix, BetterSnowVillages, ScalingHealthIssues, SillyArmorRender, ArrowAccuracy, DDD
     Use official Wearable Backpacks from curseforge again
     Removed voicechat, server owners can add it themselves
     Removed LoginHPFix, superseded by RLMixins+FermiumMixins
@@ -71,6 +77,7 @@ Config
         now max 12 days for phase 0, min 4 days for phases 1,2,3
     Disabled SillyArmorRender cosmical rendering cause it stopped mobs from going through end fountain
     Fixed up BetterQuesting quest ids, now auto update without command (→ nischitweaker) and keep progression
+    Fixed some disabled spellbooks not being hidden in JEI
 
 Structures
     Removed hardcoded careers+trades from various villagers, only kept the profession (dont worry, i kept the mending and silk touch guys)
