@@ -65,11 +65,11 @@ for table in toClear {
 val uncommonPool = LootTweaker.getTable("ebwizardry:subsets/uncommon_artefacts").getPool("uncommon_artefacts");
 uncommonPool.clearEntries();
 for name in uncommonBaublesToKeep {
-    uncommonPool.addItemEntry(itemUtils.getItem(name), 1, 0, [], [Conditions.randomChance(0.02)]);
+    uncommonPool.addItemEntry(itemUtils.getItem(name), 1, 0, [], [Conditions.randomChance(0.1)]);
 }
 
 val rarePool = LootTweaker.getTable("ebwizardry:subsets/rare_artefacts").getPool("rare_artefacts");
 rarePool.clearEntries();
 for name in rareBaublesToKeep {
-    rarePool.addItemEntry(itemUtils.getItem(name), 1, 0, [], [Conditions.randomChance(0.02)]);
+    rarePool.addItemEntry(itemUtils.getItem(name), 1, 0, [], [Conditions.randomChance(0.1)]);
 }
