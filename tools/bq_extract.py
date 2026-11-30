@@ -28,7 +28,7 @@ from typing import Any, Dict, Optional
 sys.path.insert(0, str(Path(__file__).parent))
 
 from patchers.bq_patcher import (
-    BqQuestPatcher, DEFAULT_ID_OFFSET, DEFAULT_NEW_ID_START, MARKER_COMMIT, MARKER_KEY, QSETTINGS,
+    BqQuestPatcher, DEFAULT_ID_OFFSET, DEFAULT_NEW_ID_START, DEFAULT_NEW_LINE_ID_START, MARKER_COMMIT, MARKER_KEY, QSETTINGS,
     base_to_variant, denormalize_line, diff, line_order, load_json, normalize, remap, save_json,
 )
 
@@ -44,7 +44,8 @@ def git_show(ref: str, path: str) -> Optional[str]:
 
 
 def empty_fragment() -> Dict[str, Any]:
-    return {'id_offset': DEFAULT_ID_OFFSET, 'new_id_start': DEFAULT_NEW_ID_START, 'quests': [], 'lines': []}
+    return {'id_offset': DEFAULT_ID_OFFSET, 'new_id_start': DEFAULT_NEW_ID_START,
+            'new_line_id_start': DEFAULT_NEW_LINE_ID_START, 'quests': [], 'lines': []}
 
 
 def extract(base_raw: Dict[str, Any], frag_old: Dict[str, Any], export_raw: Dict[str, Any],
@@ -55,18 +56,19 @@ def extract(base_raw: Dict[str, Any], frag_old: Dict[str, Any], export_raw: Dict
     owned_q = {q['questID:3'] for q in frag_old.get('quests', [])}
     owned_l = {l['line']['lineID:3'] for l in frag_old.get('lines', [])}
     new_id_start = frag_head.get('new_id_start', DEFAULT_NEW_ID_START)
+    new_line_id_start = frag_head.get('new_line_id_start', DEFAULT_NEW_LINE_ID_START)
     id_offset = frag_head.get('id_offset', DEFAULT_ID_OFFSET)
 
     # New quests/lines created in the editor get IDs in the variant range
-    def assign(existing, owned, base_ids, head_ids):
+    def assign(existing, owned, base_ids, head_ids, start):
         new = sorted(i for i in existing if i not in owned and i not in base_ids)
         if keep_ids:
             return {}, set(new)
         taken = set(existing) | set(head_ids) | set(base_ids)
-        next_id = max([new_id_start - 1] + [i for i in taken if new_id_start <= i < id_offset]) + 1
+        next_id = max([start - 1] + [i for i in taken if start <= i < id_offset]) + 1
         mapping = {}
         for i in new:
-            if new_id_start <= i < id_offset:
+            if start <= i < id_offset:
                 continue
             mapping[i] = next_id
             next_id += 1
@@ -74,8 +76,8 @@ def extract(base_raw: Dict[str, Any], frag_old: Dict[str, Any], export_raw: Dict
 
     head_q = {q['questID:3'] for q in frag_head.get('quests', [])}
     head_l = {l['line']['lineID:3'] for l in frag_head.get('lines', [])}
-    qmap, new_q = assign(export['quests'], owned_q, base['quests'], head_q)
-    lmap, new_l = assign(export['lines'], owned_l, base['lines'], head_l)
+    qmap, new_q = assign(export['quests'], owned_q, base['quests'], head_q, new_id_start)
+    lmap, new_l = assign(export['lines'], owned_l, base['lines'], head_l, new_line_id_start)
     for old, new in qmap.items():
         print(f"  new quest {old} -> {new}")
     for old, new in lmap.items():
@@ -84,7 +86,7 @@ def extract(base_raw: Dict[str, Any], frag_old: Dict[str, Any], export_raw: Dict
     variant_q = (owned_q | new_q) & set(export['quests'])
     variant_l = (owned_l | new_l) & set(export['lines'])
 
-    frag = {'id_offset': id_offset, 'new_id_start': new_id_start}
+    frag = {'id_offset': id_offset, 'new_id_start': new_id_start, 'new_line_id_start': new_line_id_start}
     frag['quests'] = [export['quests'][i] for i in sorted(variant_q)]
 
     order = line_order(export)

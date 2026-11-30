@@ -8,7 +8,8 @@ addressing everything by questID/lineID instead of list position.
 Fragment format (JSON, all IDs in the variant's numbering):
 {
   "id_offset": 2000,            # base IDs colliding with variant IDs move to id + offset
-  "new_id_start": 1000,         # first ID for newly extracted variant quests/lines
+  "new_id_start": 1000,         # first ID for newly extracted variant quests
+  "new_line_id_start": 100,     # first ID for newly extracted variant lines
   "quests": [ {<BQ quest incl. questID:3>}, ... ],
   "lines": [ {"after": <lineID|null>, "line": {<BQ quest line incl. lineID:3>}}, ... ],
   "removed_quests": [id, ...],
@@ -47,6 +48,7 @@ MARKER_COMMIT = 'base_commit:8'
 
 DEFAULT_ID_OFFSET = 2000
 DEFAULT_NEW_ID_START = 1000
+DEFAULT_NEW_LINE_ID_START = 100
 
 _MISSING = object()
 

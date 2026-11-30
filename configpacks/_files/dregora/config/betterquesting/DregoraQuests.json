@@ -1,6 +1,7 @@
 {
   "id_offset": 2000,
   "new_id_start": 1000,
+  "new_line_id_start": 100,
   "quests": [
     {
       "properties:10": {
@@ -31,11 +32,11 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        349,
-        352,
-        351
+        1001,
+        1004,
+        1003
       ],
-      "questID:3": 348
+      "questID:3": 1000
     },
     {
       "properties:10": {
@@ -83,7 +84,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 349
+      "questID:3": 1001
     },
     {
       "properties:10": {
@@ -103,7 +104,7 @@
           "snd_complete:8": "minecraft:entity.player.levelup",
           "issilent:1": 0,
           "repeattime:3": -1,
-          "name:8": "Nuclear Blight",
+          "name:8": "betterquesting.dregora.quest.name.351",
           "autoclaim:1": 0,
           "globalshare:1": 0,
           "simultaneous:1": 0,
@@ -131,7 +132,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 350
+      "questID:3": 1002
     },
     {
       "properties:10": {
@@ -187,9 +188,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        349
+        1001
       ],
-      "questID:3": 351
+      "questID:3": 1003
     },
     {
       "properties:10": {
@@ -238,9 +239,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        349
+        1001
       ],
-      "questID:3": 352
+      "questID:3": 1004
     },
     {
       "properties:10": {
@@ -285,9 +286,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        349
+        1001
       ],
-      "questID:3": 353
+      "questID:3": 1005
     },
     {
       "properties:10": {
@@ -318,9 +319,9 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        350
+        1002
       ],
-      "questID:3": 354
+      "questID:3": 1006
     },
     {
       "properties:10": {
@@ -351,9 +352,9 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        350
+        1002
       ],
-      "questID:3": 355
+      "questID:3": 1007
     },
     {
       "properties:10": {
@@ -402,9 +403,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        355
+        1007
       ],
-      "questID:3": 356
+      "questID:3": 1008
     },
     {
       "properties:10": {
@@ -471,7 +472,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 357
+      "questID:3": 1009
     },
     {
       "properties:10": {
@@ -516,9 +517,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        355
+        1007
       ],
-      "questID:3": 358
+      "questID:3": 1010
     },
     {
       "properties:10": {
@@ -549,7 +550,7 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 359
+      "questID:3": 1011
     },
     {
       "properties:10": {
@@ -598,9 +599,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        355
+        1007
       ],
-      "questID:3": 360
+      "questID:3": 1012
     },
     {
       "properties:10": {
@@ -649,9 +650,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        354
+        1006
       ],
-      "questID:3": 361
+      "questID:3": 1013
     },
     {
       "properties:10": {
@@ -700,9 +701,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        354
+        1006
       ],
-      "questID:3": 362
+      "questID:3": 1014
     },
     {
       "properties:10": {
@@ -751,9 +752,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        354
+        1006
       ],
-      "questID:3": 363
+      "questID:3": 1015
     },
     {
       "properties:10": {
@@ -802,9 +803,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        354
+        1006
       ],
-      "questID:3": 364
+      "questID:3": 1016
     },
     {
       "properties:10": {
@@ -853,9 +854,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        354
+        1006
       ],
-      "questID:3": 365
+      "questID:3": 1017
     },
     {
       "properties:10": {
@@ -904,9 +905,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        354
+        1006
       ],
-      "questID:3": 366
+      "questID:3": 1018
     },
     {
       "properties:10": {
@@ -955,9 +956,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        368
+        1020
       ],
-      "questID:3": 367
+      "questID:3": 1019
     },
     {
       "properties:10": {
@@ -1006,9 +1007,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        369
+        1021
       ],
-      "questID:3": 368
+      "questID:3": 1020
     },
     {
       "properties:10": {
@@ -1057,7 +1058,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 369
+      "questID:3": 1021
     },
     {
       "properties:10": {
@@ -1106,9 +1107,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        359
+        1011
       ],
-      "questID:3": 370
+      "questID:3": 1022
     },
     {
       "properties:10": {
@@ -1157,9 +1158,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        370
+        1022
       ],
-      "questID:3": 371
+      "questID:3": 1023
     },
     {
       "properties:10": {
@@ -1204,7 +1205,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 372
+      "questID:3": 1024
     },
     {
       "properties:10": {
@@ -1307,10 +1308,10 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        354,
-        355
+        1006,
+        1007
       ],
-      "questID:3": 373
+      "questID:3": 1025
     },
     {
       "properties:10": {
@@ -1341,9 +1342,9 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        358
+        1010
       ],
-      "questID:3": 374
+      "questID:3": 1026
     },
     {
       "properties:10": {
@@ -1401,7 +1402,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 375
+      "questID:3": 1027
     },
     {
       "properties:10": {
@@ -1459,7 +1460,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 376
+      "questID:3": 1028
     },
     {
       "properties:10": {
@@ -1517,7 +1518,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 377
+      "questID:3": 1029
     },
     {
       "properties:10": {
@@ -1575,7 +1576,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 378
+      "questID:3": 1030
     },
     {
       "properties:10": {
@@ -1633,7 +1634,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 379
+      "questID:3": 1031
     },
     {
       "properties:10": {
@@ -1664,21 +1665,21 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        367,
-        366,
-        371,
-        374,
-        373,
-        357,
-        372,
-        361,
-        364,
-        365,
-        363,
-        362,
-        381
+        1019,
+        1018,
+        1023,
+        1026,
+        1025,
+        1009,
+        1024,
+        1013,
+        1016,
+        1017,
+        1015,
+        1014,
+        1033
       ],
-      "questID:3": 380
+      "questID:3": 1032
     },
     {
       "properties:10": {
@@ -1751,13 +1752,13 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        376,
-        377,
-        375,
-        379,
-        378
+        1028,
+        1029,
+        1027,
+        1031,
+        1030
       ],
-      "questID:3": 381
+      "questID:3": 1033
     },
     {
       "properties:10": {
@@ -1805,7 +1806,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 382
+      "questID:3": 1034
     },
     {
       "properties:10": {
@@ -1849,7 +1850,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 383
+      "questID:3": 1035
     },
     {
       "properties:10": {
@@ -1897,7 +1898,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 385
+      "questID:3": 1036
     },
     {
       "properties:10": {
@@ -1945,7 +1946,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 386
+      "questID:3": 1037
     },
     {
       "properties:10": {
@@ -1976,11 +1977,11 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        386,
-        382,
-        385
+        1037,
+        1034,
+        1036
       ],
-      "questID:3": 387
+      "questID:3": 1038
     },
     {
       "properties:10": {
@@ -2881,9 +2882,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        387
+        1038
       ],
-      "questID:3": 388
+      "questID:3": 1039
     },
     {
       "properties:10": {
@@ -2931,7 +2932,7 @@
       },
       "rewards:9": {},
       "preRequisites:11": [],
-      "questID:3": 389
+      "questID:3": 1040
     },
     {
       "properties:10": {
@@ -2962,9 +2963,9 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        380
+        1032
       ],
-      "questID:3": 390
+      "questID:3": 1041
     },
     {
       "properties:10": {
@@ -2995,10 +2996,10 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        397,
-        394
+        1048,
+        1045
       ],
-      "questID:3": 391
+      "questID:3": 1042
     },
     {
       "properties:10": {
@@ -3029,9 +3030,9 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        348
+        1000
       ],
-      "questID:3": 392
+      "questID:3": 1043
     },
     {
       "properties:10": {
@@ -3062,9 +3063,9 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        388
+        1039
       ],
-      "questID:3": 393
+      "questID:3": 1044
     },
     {
       "properties:10": {
@@ -3109,9 +3110,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        400
+        1051
       ],
-      "questID:3": 394
+      "questID:3": 1045
     },
     {
       "properties:10": {
@@ -3160,9 +3161,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        396
+        1047
       ],
-      "questID:3": 395
+      "questID:3": 1046
     },
     {
       "properties:10": {
@@ -3211,9 +3212,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        389
+        1040
       ],
-      "questID:3": 396
+      "questID:3": 1047
     },
     {
       "properties:10": {
@@ -3258,9 +3259,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        399
+        1050
       ],
-      "questID:3": 397
+      "questID:3": 1048
     },
     {
       "properties:10": {
@@ -3305,9 +3306,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        396
+        1047
       ],
-      "questID:3": 398
+      "questID:3": 1049
     },
     {
       "properties:10": {
@@ -3356,9 +3357,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        398
+        1049
       ],
-      "questID:3": 399
+      "questID:3": 1050
     },
     {
       "properties:10": {
@@ -3407,9 +3408,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        395
+        1046
       ],
-      "questID:3": 400
+      "questID:3": 1051
     },
     {
       "properties:10": {
@@ -3458,9 +3459,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        389
+        1040
       ],
-      "questID:3": 401
+      "questID:3": 1052
     },
     {
       "properties:10": {
@@ -3512,9 +3513,9 @@
       },
       "rewards:9": {},
       "preRequisites:11": [
-        389
+        1040
       ],
-      "questID:3": 403
+      "questID:3": 1053
     },
     {
       "properties:10": {
@@ -3545,12 +3546,12 @@
       "tasks:9": {},
       "rewards:9": {},
       "preRequisites:11": [
-        391,
-        403,
-        401,
-        383
+        1042,
+        1053,
+        1052,
+        1035
       ],
-      "questID:3": 405
+      "questID:3": 1054
     }
   ],
   "lines": [
@@ -3578,49 +3579,49 @@
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -120,
-            "id:3": 382
+            "id:3": 1034
           },
           "1:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -144,
             "y:3": -120,
-            "id:3": 385
+            "id:3": 1036
           },
           "2:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -216,
             "y:3": -120,
-            "id:3": 386
+            "id:3": 1037
           },
           "3:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -72,
-            "id:3": 387
+            "id:3": 1038
           },
           "4:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -36,
-            "id:3": 388
+            "id:3": 1039
           },
           "5:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": 0,
-            "id:3": 393
+            "id:3": 1044
           }
         },
-        "lineID:3": 19
+        "lineID:3": 103
       }
     },
     {
-      "after": 23,
+      "after": 18,
       "line": {
         "properties:10": {
           "betterquesting:10": {
@@ -3643,217 +3644,217 @@
             "sizeY:3": 24,
             "x:3": -84,
             "y:3": -216,
-            "id:3": 350
+            "id:3": 1002
           },
           "1:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -48,
             "y:3": -216,
-            "id:3": 354
+            "id:3": 1006
           },
           "2:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -84,
             "y:3": -180,
-            "id:3": 355
+            "id:3": 1007
           },
           "3:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -84,
             "y:3": -144,
-            "id:3": 356
+            "id:3": 1008
           },
           "4:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -48,
             "y:3": -144,
-            "id:3": 357
+            "id:3": 1009
           },
           "5:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -84,
             "y:3": -72,
-            "id:3": 358
+            "id:3": 1010
           },
           "6:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 132,
             "y:3": -108,
-            "id:3": 359
+            "id:3": 1011
           },
           "7:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -84,
             "y:3": -108,
-            "id:3": 360
+            "id:3": 1012
           },
           "8:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 132,
             "y:3": -216,
-            "id:3": 361
+            "id:3": 1013
           },
           "9:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -12,
             "y:3": -216,
-            "id:3": 362
+            "id:3": 1014
           },
           "10:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 24,
             "y:3": -216,
-            "id:3": 363
+            "id:3": 1015
           },
           "11:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 96,
             "y:3": -216,
-            "id:3": 364
+            "id:3": 1016
           },
           "12:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 60,
             "y:3": -216,
-            "id:3": 365
+            "id:3": 1017
           },
           "13:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 168,
             "y:3": -216,
-            "id:3": 366
+            "id:3": 1018
           },
           "14:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 60,
             "y:3": -72,
-            "id:3": 367
+            "id:3": 1019
           },
           "15:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 24,
             "y:3": -72,
-            "id:3": 368
+            "id:3": 1020
           },
           "16:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -12,
             "y:3": -72,
-            "id:3": 369
+            "id:3": 1021
           },
           "17:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 132,
             "y:3": -144,
-            "id:3": 370
+            "id:3": 1022
           },
           "18:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 132,
             "y:3": -180,
-            "id:3": 371
+            "id:3": 1023
           },
           "19:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -48,
             "y:3": -108,
-            "id:3": 372
+            "id:3": 1024
           },
           "20:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -48,
             "y:3": -180,
-            "id:3": 373
+            "id:3": 1025
           },
           "21:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -48,
             "y:3": -72,
-            "id:3": 374
+            "id:3": 1026
           },
           "22:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 168,
             "y:3": -180,
-            "id:3": 375
+            "id:3": 1027
           },
           "23:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 168,
             "y:3": -108,
-            "id:3": 376
+            "id:3": 1028
           },
           "24:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 168,
             "y:3": -144,
-            "id:3": 377
+            "id:3": 1029
           },
           "25:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 96,
             "y:3": -72,
-            "id:3": 378
+            "id:3": 1030
           },
           "26:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 132,
             "y:3": -72,
-            "id:3": 379
+            "id:3": 1031
           },
           "27:10": {
             "sizeX:3": 60,
             "sizeY:3": 60,
             "x:3": 24,
             "y:3": -180,
-            "id:3": 380
+            "id:3": 1032
           },
           "28:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": 168,
             "y:3": -72,
-            "id:3": 381
+            "id:3": 1033
           },
           "29:10": {
             "sizeX:3": 36,
             "sizeY:3": 24,
             "x:3": 36,
             "y:3": -108,
-            "id:3": 390
+            "id:3": 1041
           }
         },
-        "lineID:3": 17
+        "lineID:3": 101
       }
     },
     {
-      "after": 17,
+      "after": 101,
       "line": {
         "properties:10": {
           "betterquesting:10": {
@@ -3876,45 +3877,45 @@
             "sizeY:3": 24,
             "x:3": -144,
             "y:3": -48,
-            "id:3": 348
+            "id:3": 1000
           },
           "1:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -144,
             "y:3": -96,
-            "id:3": 349
+            "id:3": 1001
           },
           "2:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -72,
-            "id:3": 351
+            "id:3": 1003
           },
           "3:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -108,
             "y:3": -72,
-            "id:3": 352
+            "id:3": 1004
           },
           "4:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -144,
             "y:3": -144,
-            "id:3": 353
+            "id:3": 1005
           },
           "5:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -144,
             "y:3": 0,
-            "id:3": 392
+            "id:3": 1043
           }
         },
-        "lineID:3": 14
+        "lineID:3": 100
       }
     },
     {
@@ -3941,94 +3942,94 @@
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -156,
-            "id:3": 383
+            "id:3": 1035
           },
           "1:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -192,
-            "id:3": 389
+            "id:3": 1040
           },
           "2:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -84,
-            "id:3": 391
+            "id:3": 1042
           },
           "3:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -240,
             "y:3": -96,
-            "id:3": 394
+            "id:3": 1045
           },
           "4:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -240,
             "y:3": -216,
-            "id:3": 395
+            "id:3": 1046
           },
           "5:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -228,
-            "id:3": 396
+            "id:3": 1047
           },
           "6:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -120,
             "y:3": -96,
-            "id:3": 397
+            "id:3": 1048
           },
           "7:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -120,
             "y:3": -216,
-            "id:3": 398
+            "id:3": 1049
           },
           "8:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -108,
             "y:3": -156,
-            "id:3": 399
+            "id:3": 1050
           },
           "9:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -252,
             "y:3": -156,
-            "id:3": 400
+            "id:3": 1051
           },
           "10:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -216,
             "y:3": -156,
-            "id:3": 401
+            "id:3": 1052
           },
           "11:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -144,
             "y:3": -156,
-            "id:3": 403
+            "id:3": 1053
           },
           "12:10": {
             "sizeX:3": 24,
             "sizeY:3": 24,
             "x:3": -180,
             "y:3": -120,
-            "id:3": 405
+            "id:3": 1054
           }
         },
-        "lineID:3": 18
+        "lineID:3": 102
       }
     }
   ],
@@ -4041,10 +4042,10 @@
           "preRequisites:11"
         ],
         "add": [
-          390,
-          391,
-          392,
-          393
+          1041,
+          1042,
+          1043,
+          1044
         ],
         "remove": []
       }
