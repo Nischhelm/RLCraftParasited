@@ -624,6 +624,8 @@ for amount in 1 to 9 {
     recipes.addShapeless("disintegrate".concat(amount as string), <bountifulbaubles:spectralsilt> * amount, ingredients);
 }
 
+recipes.addShapeless("disintegrateheartshard", <scalinghealth:heartdust> * 4, [<bountifulbaubles:disintegrationtablet>, <scalinghealth:crystalshard>]);
+
 //recipes.addShaped("rec33",<advanced-fishing:blazing_fishing_pole>,
 // [[null,null,<minecraft:blaze_rod>],
 //  [null,<minecraft:blaze_rod>,<ore:string>],
