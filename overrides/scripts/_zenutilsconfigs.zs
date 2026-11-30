@@ -29,6 +29,15 @@ ConfigUtils.named("parasited")
         } as string[][string]).displayName("Race Weapon Affinities").comment("Which weapon types each trinkets race has an affinity for").add()
         .rangedDouble("fairyBlockChance", 0.2, 0.0, 1.0).sliding().displayName("Fairy Block Chance").comment("Chance to fully ignore attacks. 0.2=20%").add()
 .add()
+.category("magicexpert")
+        .rangedDouble("cooldownReduction", 0.05, 0.0, 0.1).sliding().displayName("Cooldown Reduction").comment("Spell cooldown reduction per Magic Expert level. 0.05=-5%").add()
+        .rangedDouble("castTimeReduction", 0.05, 0.0, 0.1).sliding().displayName("Cast Time Reduction").comment("Spell charge-up time reduction per Magic Expert level. 0.05=-5%").add()
+        .doubleValue("rangeIncrease", 0.05).displayName("Range Increase").comment("Spell range increase per Magic Expert level. 0.05=+5%").add()
+        .doubleValue("blastIncrease", 0.05).displayName("Blast Radius Increase").comment("Spell blast radius increase per Magic Expert level. 0.05=+5%").add()
+        .doubleValue("durationIncrease", 0.05).displayName("Duration Increase").comment("Spell and summon duration increase per Magic Expert level. 0.05=+5%").add()
+        .doubleValue("potencyIncrease", 0.02).displayName("Potency Increase").comment("Spell potency increase per Magic Expert level. Stacks with the Magic Damage skill. 0.02=+2%").add()
+        .doubleValue("summonHealthIncrease", 0.05).displayName("Summon Health Increase").comment("Wizardry summon max health increase per Magic Expert level. 0.05=+5%").add()
+.add()
 .stringValues("championFiveBooks",
         "somanyenchantments:supremesharpness",
         "somanyenchantments:supremesmite",
