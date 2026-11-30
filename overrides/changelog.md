@@ -1,4 +1,7 @@
---- Nov 30 2026 ---
+--- Nov 30 2026 --- #2 servercrashfix
+
+for #2 you can also just update srpmixins, nischitweaker, antiquecities to their .1 version
+and downgrade zenutils to 1.27.5
 
 This is a pretty big update, a lot of new mechanics and content, like 
     Bookwyrm in a Bucket
