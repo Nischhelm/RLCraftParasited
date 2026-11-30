@@ -1,10 +1,10 @@
---- Nov 2X 2026 ---
+--- Nov 30 2026 ---
 
 This is a pretty big update, a lot of new mechanics and content, like 
-    the Bookwyrm in a Bucket, 
-    the Anti-Lures, 
-    the Infested Bed portal in the End Flipped Castle struct
-    the entire Source dimension
+    Bookwyrm in a Bucket
+    Anti-Lures
+    Infested Bed portal in the End Flipped Castle struct
+    an entire Source dimension
     so many more socket gems & combinations
     the removal of the skyhighPara spawner allowing sky bases (but nerfing spawnbased farms)
     more gear from nanonaitor (defenders & arsenal)
