@@ -7,8 +7,9 @@ This is a pretty big update, a lot of new mechanics and content, like
     the entire Source dimension
     so many more socket gems & combinations
     the removal of the skyhighPara spawner allowing sky bases (but nerfing spawnbased farms)
-    more gear from nanonaitor
+    more gear from nanonaitor (defenders & arsenal)
     dans bridges
+    mana unification & mana levelup skill page
 
 Mods
     Added Bubble Columns Backport
