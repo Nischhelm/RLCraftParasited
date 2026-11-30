@@ -70,6 +70,7 @@ Config
     Reduced Min/Max days per phase by about 0.67x, as i realised it doesnt count actual days but 20 minutes playtime.
         now max 12 days for phase 0, min 4 days for phases 1,2,3
     Disabled SillyArmorRender cosmical rendering cause it stopped mobs from going through end fountain
+    Fixed up BetterQuesting quest ids, now auto update without command (→ nischitweaker) and keep progression
 
 Structures
     Removed hardcoded careers+trades from various villagers, only kept the profession (dont worry, i kept the mending and silk touch guys)
@@ -79,6 +80,12 @@ Scripts
     Fixed some barely relevant smelting recipes
     Fixed some barely relevant brewing recipes
     Added even more bauble knife snipping recipes (quivers)
+    Added tooltip for ender crown telegraphing its immunity to instability
+    Fixed blood tears dropping in overworld even though they shouldnt...
+    Added recipe to disintegrate multiple baubles to spectral silt at once
+    Added recipe to disintegrate heart crystal shards to 4 heart dust if ppl wanna craft vampire arrows
+    Made ebwiz shrine bauble loot 5x less rare (now 10% per bauble per loot table)
+    Added magic class + skills in LevelUp menu
 
 Shaders
     (Hopefully?) Fixed Nvidia RTX 50 series crash with RLCraft complementary shaders (by disabling PROJECTED_CAUSTICS)
@@ -91,6 +98,7 @@ Dregora-specifics
     Updated pinatamobs (infernals and champions cant be pinata now)
     Updated UnHideFlags (it had stopped working woopsie)
     Updated NuclearCraft (whatever)
+    Downgraded ContentCreator to the latest version that doesnt complain on servers
 
 Configpacks
     No additional changes
