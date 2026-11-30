@@ -72,7 +72,7 @@ tooltip.srparasites:lurecomponent.6=§eLvl 6 - Biome
 
 tooltip.magikarp=§a+10 Luck!
 
-tooltip.xat:ender_tiara=§5Makes the wearer immune to Instability
+tooltip.xat:ender_tiara=§6Immunity to §aInstability
 
 ##################################################################
 # Arsenal_Defenders_JEI.zs
