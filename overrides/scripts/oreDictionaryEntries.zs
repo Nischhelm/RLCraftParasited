@@ -99,6 +99,11 @@ for element in ["healing", "fire", "lightning", "ice", "necromancy", "sorcery", 
     }
 }
 
+// Items the disintegration tablet turns into spectral silt
+<ore:disintegrable>.add(<bountifulbaubles:trinketbrokenheart>, <bountifulbaubles:trinketballoon>, <bountifulbaubles:shieldcobalt:*>, <bountifulbaubles:shieldobsidian:*>, <bountifulbaubles:magicmirror>, <bountifulbaubles:wormholemirror>, <bountifulbaubles:trinketluckyhorseshoe>, <bountifulbaubles:trinketmagiclenses:*>, <bountifulbaubles:amuletcross>, <bountifulbaubles:amuletsinempty>, <bountifulbaubles:flaregun>, <bountifulbaubles:brokenblackdragonscale>, <bountifulbaubles:phantomprism>, <bountifulbaubles:trinketbezoar>, <bountifulbaubles:trinketvitamins>, <bountifulbaubles:trinketapple>, <bountifulbaubles:ringoverclocking>, <bountifulbaubles:ringfreeaction>, <bountifulbaubles:enderdragonscale>, <bountifulbaubles:trinketblackdragonscale>, <bountifulbaubles:trinketmixeddragonscale>, <bountifulbaubles:trinketankhcharm>, <bountifulbaubles:amuletsingluttony>, <bountifulbaubles:amuletsinpride>, <bountifulbaubles:amuletsinwrath>, <bountifulbaubles:trinketobsidianskull>);
+<ore:disintegrable>.add(<artifacts:shock_pendant>, <artifacts:flame_pendant>, <artifacts:thorn_pendant>, <artifacts:ultimate_pendant>, <artifacts:panic_necklace>, <artifacts:whoopie_cushion>, <artifacts:bottled_cloud>, <artifacts:bottled_fart>, <artifacts:magma_stone>, <artifacts:feral_claws>, <artifacts:power_glove>, <artifacts:mechanical_glove>, <artifacts:fire_gauntlet>, <artifacts:drinking_hat>, <artifacts:star_cloak>, <artifacts:pocket_piston>, <artifacts:antidote_vessel>, <artifacts:bubble_wrap>, <artifacts:sacrificial_amulet>, <artifacts:lucky_clover>);
+<ore:disintegrable>.add(<quark:rune:16>);
+
 // Foliage Grass Ore Dictionary
 val oreFoliageGrass = <ore:grassFoliage>; // For short grass/tall grass, not blocks
 oreFoliageGrass.add(<minecraft:tallgrass:1>); // Short Grass, Tall Grass drops as this

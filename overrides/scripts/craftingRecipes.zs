@@ -1,4 +1,5 @@
 import crafttweaker.item.IItemStack;
+import crafttweaker.item.IIngredient;
 import dynamic.zenutils.config.Parasited;
 import crafttweaker.recipes.ICraftingInfo;
 import mods.betterendforge.Alloying;
@@ -611,35 +612,17 @@ recipes.addShaped("rec30",<bountifulbaubles:amuletsinempty>,
 
 //recipes.addShapeless("rec32",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<minecraft:emerald_block>]);
 
-recipes.addShapeless("rec31x",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:phantomprism>]);
+for item in ["trinketbrokenheart", "trinketballoon", "shieldcobalt", "shieldobsidian", "magicmirror", "wormholemirror", "trinketluckyhorseshoe", "trinketmagiclenses", "amuletcross", "amuletsinempty", "flaregun", "brokenblackdragonscale"] {
+    recipes.removeByRecipeName("bountifulbaubles:disintegrate_item.bountifulbaubles.".concat(item));
+}
 
-recipes.addShapeless("rec31y",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:trinketbezoar>]);
-
-recipes.addShapeless("rec31z",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:trinketvitamins>]);
-
-recipes.addShapeless("rec31a",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:trinketapple>]);
-
-recipes.addShapeless("rec31s",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:ringoverclocking>]);
-
-recipes.addShapeless("rec31d",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:ringfreeaction>]);
-
-recipes.addShapeless("rec31f",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:enderdragonscale>]);
-
-recipes.addShapeless("rec31g",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:trinketblackdragonscale>]);
-
-recipes.addShapeless("rec31h",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:trinketmixeddragonscale>]);
-
-recipes.addShapeless("rec31j",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:trinketankhcharm>]);
-
-recipes.addShapeless("rec31k",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:amuletsingluttony>]);
-
-recipes.addShapeless("rec31l",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:amuletsinpride>]);
-
-recipes.addShapeless("rec31q",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:amuletsinwrath>]);
-
-recipes.addShapeless("rec31e",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<bountifulbaubles:trinketobsidianskull>]);
-
-recipes.addShapeless("rec31w",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<quark:rune:16>]);
+for amount in 1 to 9 {
+    var ingredients = [<bountifulbaubles:disintegrationtablet>] as IIngredient[];
+    for i in 0 to amount {
+        ingredients += <ore:disintegrable>;
+    }
+    recipes.addShapeless("disintegrate".concat(amount as string), <bountifulbaubles:spectralsilt> * amount, ingredients);
+}
 
 //recipes.addShaped("rec33",<advanced-fishing:blazing_fishing_pole>,
 // [[null,null,<minecraft:blaze_rod>],
@@ -1962,27 +1945,6 @@ recipes.addShaped("armor4",<rlmixins:steel_boots>,
 //=================================
 //ArtiFACTS bro
 //=================================
-
-recipes.addShapeless("rlartifact1",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:shock_pendant>]);
-recipes.addShapeless("rlartifact2",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:flame_pendant>]);
-recipes.addShapeless("rlartifact3",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:thorn_pendant>]);
-recipes.addShapeless("rlartifact4",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:ultimate_pendant>]);
-recipes.addShapeless("rlartifact5",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:panic_necklace>]);
-recipes.addShapeless("rlartifact6",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:whoopie_cushion>]);
-recipes.addShapeless("rlartifact7",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:bottled_cloud>]);
-recipes.addShapeless("rlartifact8",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:bottled_fart>]);
-recipes.addShapeless("rlartifact9",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:magma_stone>]);
-recipes.addShapeless("rlartifact10",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:feral_claws>]);
-recipes.addShapeless("rlartifact11",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:power_glove>]);
-recipes.addShapeless("rlartifact12",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:mechanical_glove>]);
-recipes.addShapeless("rlartifact13",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:fire_gauntlet>]);
-recipes.addShapeless("rlartifact14",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:drinking_hat>]);
-recipes.addShapeless("rlartifact15",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:star_cloak>]);
-recipes.addShapeless("rlartifact16",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:pocket_piston>]);
-recipes.addShapeless("rlartifact17",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:antidote_vessel>]);
-recipes.addShapeless("rlartifact18",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:bubble_wrap>]);
-recipes.addShapeless("rlartifact19",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:sacrificial_amulet>]);
-recipes.addShapeless("rlartifact20",<bountifulbaubles:spectralsilt>,[<bountifulbaubles:disintegrationtablet>,<artifacts:lucky_clover>]);
 
 recipes.addShapeless("somuchsilt",<bountifulbaubles:spectralsilt>*8,[<bountifulbaubles:disintegrationtablet>,<quark:rune:3>,<quark:rune:6>,<quark:rune:7>,<quark:rune:8>,<quark:rune:10>,<quark:rune:12>,<quark:rune:13>,<quark:rune:15>]);
 
