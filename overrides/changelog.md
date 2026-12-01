@@ -1,3 +1,8 @@
+--- Dec XX 2026 ---
+
+Config
+    Wither Ash no longer drops from withers and wither skeletons, instead craft it from wither bones
+
 --- Nov 30 2026 --- #2 servercrashfix
 
 for #2 you can also just update srpmixins, nischitweaker, antiquecities to their .1 version

@@ -2018,6 +2018,8 @@ recipes.addShapeless("bottlebegone2",<minecraft:glass_bottle>,[<inspirations:mat
   [<minecraft:ghast_tear>,<minecraft:paper>,<minecraft:ghast_tear>],
   [null,<minecraft:ghast_tear>,null]]);
 
+recipes.addShapeless("witherash",<quark:black_ash>*4,[<iceandfire:witherbone>]);
+
 recipes.addShaped("antimagictalisman",<rlmixins:antimagic_talisman>,
  [[null,<quark:black_ash>,null],
   [<quark:black_ash>,<rlmixins:cleansing_talisman>,<quark:black_ash>],
