@@ -13,7 +13,7 @@
     {
       "Potion Name": "minecraft:regeneration",
       "Amplifier": 0,
-      "Duration": 51,
+      "Duration": 90,
       "Activator": {
         "Activation Rate": 50,
         "Activator Type": "Passive",

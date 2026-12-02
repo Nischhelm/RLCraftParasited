@@ -8,7 +8,7 @@
         {
           "Potion Name": "minecraft:regeneration",
           "Amplifier": 0,
-          "Duration": 50,
+          "Duration": 90,
           "Activator": {
             "Activator Type": "Multi Effect"
           },
@@ -24,7 +24,7 @@
         {
           "Potion Name": "minecraft:health_boost",
           "Amplifier": 0,
-          "Duration": 50,
+          "Duration": 90,
           "Activator": {
             "Activator Type": "Multi Effect"
           },
@@ -39,7 +39,7 @@
         }
       ],
       "Activator": {
-        "Activation Rate": 51,
+        "Activation Rate": 50,
         "Activator Type": "Passive"
       },
       "Targets": [
