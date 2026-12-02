@@ -1,7 +1,7 @@
 --- Dec XX 2026 ---
 
 Config
-    Wither Ash no longer drops from withers and wither skeletons, instead craft it from wither bones
+    Wither Ash no longer drops from withers and wither skeletons, instead craft it from wither shards
 
 --- Nov 30 2026 --- #2 servercrashfix
 
