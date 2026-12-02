@@ -4,33 +4,44 @@
 import sys
 from pathlib import Path
 
+def is_section_header(lines, i):
+    """Section headers (Mods, Config, ...) are short unindented lines followed by an indented line.
+    Long lines or ones ending in ':' or ',' are lead-ins to a list in the description instead."""
+    line = lines[i]
+    if not line.strip() or line[0].isspace() or line.strip().startswith('---'):
+        return False
+    if i + 1 >= len(lines) or not lines[i + 1].strip() or not lines[i + 1][0].isspace():
+        return False
+    text = line.strip()
+    return len(text.split()) <= 6 and not text.endswith((':', ','))
+
 def convert_to_markdown_lists(text):
-    """Convert indented text to markdown lists"""
+    """Keep the top description as is, turn section headers into ### headings and indented lines into lists"""
     lines = text.split('\n')
     result = []
+    in_sections = False
 
-    for line in lines:
-        # Skip separator lines and empty lines
+    for i, line in enumerate(lines):
+        # Keep separator lines and empty lines
         if line.strip().startswith('---') or not line.strip():
+            if line.strip().startswith('---'):
+                in_sections = False
             result.append(line)
             continue
 
-        # Count leading spaces
+        if is_section_header(lines, i):
+            in_sections = True
+            result.append(f"### {line.strip()}")
+            continue
+
         stripped = line.lstrip()
         indent_count = len(line) - len(stripped)
 
-        # Convert to markdown list format
-        # 0 spaces -> "- text"
-        # 4 spaces -> "  - text" (2 spaces + dash)
-        # 8 spaces -> "    - text" (4 spaces + dash)
         if indent_count == 0:
-            result.append(f"- {stripped}")
-        elif indent_count == 4:
-            result.append(f"  - {stripped}")
-        elif indent_count == 8:
-            result.append(f"    - {stripped}")
+            # Unindented lines are plain text in the description and list entries within sections
+            result.append(f"- {stripped}" if in_sections else line.rstrip())
         else:
-            # For other indents, preserve as-is but add dash
+            # 4 spaces -> "  - text", 8 spaces -> "    - text"
             markdown_indent = ' ' * ((indent_count // 4) * 2)
             result.append(f"{markdown_indent}- {stripped}")
 
@@ -45,7 +56,7 @@ def extract_latest_changelog(changelog_path):
         # Find first two separator lines
         separator_indices = []
         for i, line in enumerate(lines):
-            if line.strip().startswith('---') and line.strip().endswith('---'):
+            if line.strip().startswith('---'):
                 separator_indices.append(i)
                 if len(separator_indices) == 2:
                     break
