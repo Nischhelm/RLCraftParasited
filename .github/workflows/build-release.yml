@@ -64,7 +64,7 @@ jobs:
 
           ### Modpacks:
           - **RLCraft Parasited.zip** - Main pack, building on RLCraft 2.10 betas
-          - **Dregora Parasited.zip** - Main pack ported to Dregora 1.1.2b
+          - **Dregora Parasited.zip** - Main pack ported to Dregora 1.1.2b (not 1.2.0, that's not even out yet shuddup)
           
           ### Installation:
           Import the ZIP of your choice in CurseForge app or similar features in other launchers.
