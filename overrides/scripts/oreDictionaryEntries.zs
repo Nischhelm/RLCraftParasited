@@ -122,3 +122,7 @@ if (loadedMods has "biomesoplenty") {
         if (!isNull(item)) { oreFoliageGrass.add(item); }
     }
 }
+
+<ore:oreRuby>.add(<iceandfire:chared_ruby_ore>);
+<ore:oreSapphire>.add(<iceandfire:frozen_sapphire_ore>);
+<ore:oreAmethyst>.add(<iceandfire:crackled_amethyst_ore>);
