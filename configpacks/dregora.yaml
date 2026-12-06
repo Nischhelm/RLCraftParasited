@@ -617,56 +617,91 @@ patches:
 
   - type: cfg_patch
     file: config/battletowers.cfg
-    description: "TODO: Describe what changes in battletowers.cfg"
+    description: "copper and hazmat loot, heart dust/shards instead of heart containers, fewer diamonds at the top, no towers in nuclear/abyssal biomes"
     changes:
       battletowerchestitems:
-        S:"Floor 1": spartanweaponry:dagger_stone-0-2-1-1;spartanweaponry:longsword_stone-0-2-1-1;spartanweaponry:katana_stone-0-2-1-1;spartanweaponry:saber_stone-0-2-1-1;spartanweaponry:rapier_stone-0-2-1-1;spartanweaponry:greatsword_stone-0-2-1-1;spartanweaponry:hammer_stone-0-2-1-1;spartanweaponry:warhammer_stone-0-2-1-1;spartanweaponry:spear_stone-0-2-1-1;spartanweaponry:halberd_stone-0-2-1-1;leather_helmet-0-20-1-1;leather_chestplate-0-20-1-1;leather_leggings-0-20-1-1;leather_boots-0-20-1-1;stick-0-75-5-6;wheat_seeds-0-75-3-5;planks-0-75-5-6;reeds-0-75-3-5;torch-0-80-3-10;experience_bottle-0-100-1-1;scalinghealth:heartdust-0-1-1-1
-        S:"Floor 2": spartanweaponry:pike_stone-0-2-1-1;spartanweaponry:lance_stone-0-2-1-1;spartanweaponry:longbow_leather-0-2-1-1;spartanweaponry:crossbow_leather-0-2-1-1;spartanweaponry:throwing_knife_stone-0-2-1-1;spartanweaponry:throwing_axe_stone-0-2-1-1;spartanweaponry:javelin_stone-0-2-1-1;spartanweaponry:boomerang_stone-0-2-1-1;spartanweaponry:battleaxe_stone-0-2-1-1;spartanweaponry:mace_stone-0-2-1-1;leather_helmet-0-20-1-1;leather_chestplate-0-20-1-1;leather_leggings-0-20-1-1;leather_boots-0-20-1-1;wool-0-50-2-8;wool-0-50-2-8;wool-0-75-2-8;stone_sword-0-50-1-1;stone_pickaxe-0-50-1-1;stone_axe-0-50-1-1;torch-0-80-3-3;stone_button-0-50-2-2;cobblestone-0-50-2-20;cobblestone-0-50-2-20;scalinghealth:heartdust-0-1-1-1
-        S:"Floor 3": iceandfire:armor_copper_metal_helmet-0-20-1-1;iceandfire:armor_copper_metal_chestplate-0-20-1-1;iceandfire:armor_copper_metal_leggings-0-20-1-1;iceandfire:armor_copper_metal_boots-0-20-1-1;iceandfire:copper_sword-0-50-1-1;iceandfire:copper_pickaxe-0-50-1-1;iceandfire:copper_axe-0-50-1-1;clay_ball-0-50-2-20;clay_ball-0-50-2-20;brick_block-0-50-2-20;brick_block-0-50-2-20;bowl-0-75-2-4;coal-0-90-2-4;string-0-80-2-5;wool-0-50-1-8;wool-0-50-1-8;wool-0-50-1-8;scalinghealth:heartdust-0-1-1-1;ChestGenHook:gameplay/fishing/junk:5
-        S:"Floor 4": slime_ball-0-20-1-8;iceandfire:armor_copper_metal_helmet-0-20-1-1;iceandfire:armor_copper_metal_chestplate-0-20-1-1;iceandfire:armor_copper_metal_leggings-0-20-1-1;iceandfire:armor_copper_metal_boots-0-20-1-1;iceandfire:armor_silver_metal_helmet-0-5-1-1;iceandfire:armor_silver_metal_chestplate-0-5-1-1;iceandfire:armor_silver_metal_leggings-0-5-1-1;iceandfire:armor_silver_metal_boots-0-5-1-1;slime_ball-0-10-1-8;glass-0-75-3-10;glass-0-75-3-10;glass-0-75-3-10;feather-0-75-4-10;bread-0-75-2-10;apple-0-75-2-5;scalinghealth:heartdust-0-1-1-1;ChestGenHook:gameplay/fishing/treasure:5
-        S:"Floor 5": toolbelt:belt-0-15-1-1;toolbelt:pouch-0-15-1-1;wearablebackpacks:backpack-0-10-1-1;compass-0-50-1-1;minecraft:map-0-10-1-1;iceandfire:armor_silver_metal_helmet-0-10-1-1;iceandfire:armor_silver_metal_chestplate-0-10-1-1;iceandfire:armor_silver_metal_leggings-0-10-1-1;iceandfire:armor_silver_metal_boots-0-10-1-1;slime_ball-0-20-1-8;clock-0-75-1-1;brown_mushroom-0-75-2-2;red_mushroom-0-75-2-2;sapling-0-90-3-3;wheat-0-75-4-4;scalinghealth:heartdust-0-1-1-1;ChestGenHook:chests/abandoned_mineshaft:5
-        S:"Floor 6": toolbelt:belt-0-15-1-1;toolbelt:pouch-0-15-1-1;wearablebackpacks:backpack-0-10-1-1;slime_ball-0-10-1-8;minecraft:map-0-10-1-1;antiqueatlas:empty_antique_atlas-0-10-1-1;iron_helmet-0-10-1-1;iron_chestplate-0-10-1-1;iron_leggings-0-10-1-1;iron_boots-0-10-1-1;iron_helmet-0-10-1-1;slime_ball-0-20-1-8;compass-0-75-1-1;bookshelf-0-70-1-5;tnt-0-50-1-10;sign-0-50-1-2;fishing_rod-0-75-1-1;pumpkin_seeds-0-60-2-2;melon_seeds-0-60-3-3;scalinghealth:heartdust-0-1-1-1;ChestGenHook:chests/simple_dungeon:1
-        S:"Floor 7": antiqueatlas:empty_antique_atlas-0-10-1-1;iron_helmet-0-10-1-1;iron_chestplate-0-10-1-1;iron_leggings-0-10-1-1;iron_boots-0-10-1-1;iron_helmet-0-10-1-1;armorunder:auto_chestplate_liner-0-1-1-1;armorunder:auto_leggings_liner-0-1-1-1;iron_horse_armor-0-25-1-1;iron_horse_armor-0-25-1-1;bookshelf-0-70-1-5;diamond_sword-0-40-1-1;diamond_pickaxe-0-40-1-1;golden_apple-0-60-1-1;iron_sword-0-60-1-1;gunpowder-0-75-3-10;leather-0-75-4-8;fish-0-75-3-3;dye-0-60-1-2;scalinghealth:crystalshard-0-1-1-1;ChestGenHook:chests/simple_dungeon:2
-        S:"Floor 8": nuclearcraft:helm_hazmat-0-10-1-1;nuclearcraft:chest_hazmat-0-10-1-1;nuclearcraft:legs_hazmat-0-10-1-1;nuclearcraft:boots_hazmat-0-10-1-1;armorunder:auto_chestplate_liner-0-2-1-1;armorunder:auto_leggings_liner-0-2-1-1;baubles:ring-0-10-1-1;qualitytools:emerald_ring-0-10-1-1;qualitytools:emerald_amulet-0-10-1-1;golden_horse_armor-0-25-1-1;golden_horse_armor-0-25-1-1;lapis_block-0-70-1-3;glowstone_dust-0-70-1-5;bookshelf-0-70-1-5;iron_ingot-0-70-1-5;iron_ingot-0-70-1-5;iron_ingot-0-70-1-5;scalinghealth:crystalshard-0-1-1-1;ChestGenHook:chests/simple_dungeon:3
-        S:"Floor 9": bountifulbaubles:spectralsilt-0-1-1-4;xat:glowing_ingot-0-15-1-2;potionfingers:ring-0-10-1-1;blaze_rod-0-20-1-2;armorunder:auto_chestplate_liner-0-3-1-1;armorunder:auto_leggings_liner-0-3-1-1;baubles:ring-0-10-1-1;qualitytools:emerald_ring-0-10-1-1;qualitytools:emerald_amulet-0-10-1-1;diamond_horse_armor-0-15-1-1;diamond_horse_armor-0-10-1-1;lapis_block-0-70-1-3;experience_bottle-0-50-1-16;blaze_powder-0-50-1-5;glowstone_dust-0-70-1-5;glowstone_dust-0-70-1-5;diamond_helmet-0-30-1-1;diamond_chestplate-0-30-1-1;diamond_leggings-0-30-1-1;diamond_boots-0-30-1-1;bookshelf-0-70-1-5;bookshelf-0-70-1-5;bookshelf-0-70-1-5;ender_pearl-0-50-1-4;emerald-0-40-3-6;emerald-0-30-4-8;emerald_block-0-30-1-3;redstone_lamp-0-60-2-2;brewing_stand-0-50-1-1;scalinghealth:crystalshard-0-1-1-1;ChestGenHook:chests/simple_dungeon:4
-        S:"Top Floor": defiledlands:essence_mourner-0-5-1-4;defiledlands:essence_destroyer-0-5-1-4;defiledlands:ravaging_ingot-0-5-1-4;bountifulbaubles:spectralsilt-0-1-1-4;xat:glowing_ingot-0-15-1-2;potionfingers:ring-0-10-1-1;baubles:ring-0-10-1-1;xpbook:xp_book-0-3-1-1;xpbook:xp_book-250-3-1-1;xpbook:xp_book-500-3-1-1;xpbook:xp_book-1000-3-1-1;qualitytools:emerald_ring-0-10-1-1;qualitytools:emerald_amulet-0-10-1-1;nether_star-0-1-1-1;lapis_block-0-70-1-3;experience_bottle-0-50-1-10;experience_bottle-0-50-1-10;blaze_powder-0-50-1-5;blaze_rod-0-50-1-4;glowstone_dust-0-70-1-5;glowstone_dust-0-70-1-5;glowstone_dust-0-70-1-5;ender_pearl-0-50-1-4;diamond-0-25-1-3;diamond-0-10-2-4;diamond-0-5-3-5;diamond_block-0-5-1-2;redstone-0-75-5-10;gold_ingot-0-70-8-16;ChestGenHook:chests/simple_dungeon:5
-      biomespawnallowed:
-        B:"Abyssal Gate": false
-        B:"Abyssal Rift": false
-        B:"Nuclear Blight": false
-        B:"Parasite Biome": false
-        B:bamboo_forest: true
-        B:biome_parasite: false
-        B:cherry_blossom_grove: true
-        B:coral_reef: true
-        B:flower_island: true
-        B:lavender_fields: true
-        B:maple_woods: true
-        B:nuclear_wasteland: false
-        B:overgrown_cliffs: true
-        B:overworld_abyssal_gate: false
-        B:overworld_abyssal_rift: false
-        B:overworld_ancient_autumn_forest: true
-        B:overworld_ancient_rainforest: true
-        B:overworld_ancient_tundra: true
-        B:overworld_carnivorous_forest: true
-        B:overworld_compass_center_dregora: true
-        B:overworld_crystal_abyss: true
-        B:overworld_dead_mesa: true
-        B:overworld_dead_river: true
-        B:overworld_dead_shores: true
-        B:overworld_dead_wastelands: true
-        B:overworld_deep_ocean_trench: true
-        B:overworld_dry_rocky_forests: true
-        B:overworld_green_peaks: true
-        B:overworld_grey_fungal: true
-        B:overworld_polluted_ocean: true
-        B:overworld_rainforest_beach: true
-        B:overworld_rotten_fungal_plains: true
-        B:overworld_yellowstone: true
-        B:wasteland: true
-        B:white_beach: true
+        S:"Floor 1":
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:heartdust-0-1-1-1"
+        S:"Floor 2":
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:heartdust-0-1-1-1"
+        S:"Floor 3":
+          remove:
+            - chainmail_helmet-0-20-1-1
+            - chainmail_chestplate-0-20-1-1
+            - chainmail_leggings-0-20-1-1
+            - chainmail_boots-0-20-1-1
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:heartdust-0-1-1-1"
+          add:
+            - "iceandfire:armor_copper_metal_helmet-0-20-1-1"
+            - "iceandfire:armor_copper_metal_chestplate-0-20-1-1"
+            - "iceandfire:armor_copper_metal_leggings-0-20-1-1"
+            - "iceandfire:armor_copper_metal_boots-0-20-1-1"
+            - "iceandfire:copper_sword-0-50-1-1"
+            - "iceandfire:copper_pickaxe-0-50-1-1"
+            - "iceandfire:copper_axe-0-50-1-1"
+        S:"Floor 4":
+          remove:
+            - chainmail_helmet-0-20-1-1
+            - chainmail_chestplate-0-20-1-1
+            - chainmail_leggings-0-20-1-1
+            - chainmail_boots-0-20-1-1
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:heartdust-0-1-1-1"
+          add:
+            - "iceandfire:armor_copper_metal_helmet-0-20-1-1"
+            - "iceandfire:armor_copper_metal_chestplate-0-20-1-1"
+            - "iceandfire:armor_copper_metal_leggings-0-20-1-1"
+            - "iceandfire:armor_copper_metal_boots-0-20-1-1"
+        S:"Floor 5":
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:heartdust-0-1-1-1"
+        S:"Floor 6":
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:heartdust-0-1-1-1"
+        S:"Floor 7":
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:crystalshard-0-1-1-1"
+        S:"Floor 8":
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:crystalshard-0-1-1-1"
+          add:
+            - "nuclearcraft:helm_hazmat-0-10-1-1"
+            - "nuclearcraft:chest_hazmat-0-10-1-1"
+            - "nuclearcraft:legs_hazmat-0-10-1-1"
+            - "nuclearcraft:boots_hazmat-0-10-1-1"
+        S:"Floor 9":
+          replace:
+            - old: "scalinghealth:heartcontainer-0-1-1-1"
+              new: "scalinghealth:crystalshard-0-1-1-1"
+        S:"Top Floor":
+          remove:
+            - "scalinghealth:heartcontainer-0-1-1-1"
+          replace:
+            - old: diamond-0-50-1-3
+              new: diamond-0-25-1-3
+            - old: diamond-0-30-2-4
+              new: diamond-0-10-2-4
+            - old: diamond-0-20-3-5
+              new: diamond-0-5-3-5
+            - old: diamond_block-0-30-1-2
+              new: diamond_block-0-5-1-2
       mainoptions:
+        S:"Biome Blacklist":
+          add:
+            - nuclear_wasteland
+            - overworld_abyssal_gate
+            - overworld_abyssal_rift
         I:"Minimum Distance between 2 BattleTowers": 700
 
   - type: json_patch
@@ -1686,14 +1721,15 @@ patches:
 
   - type: cfg_patch
     file: config/infernalmobs.cfg
-    description: "TODO: Describe what changes in infernalmobs.cfg"
+    description: "Wither is always infernal, zombie piranhas never are"
     changes:
-      entitiesalwaysinfernal:
-        B:EntityWither: true
       general:
-        S:droppedItemIDsElite: xat:glowing_ingot-0-1-3,xat:ender_tiara,bountifulbaubles:spectralsilt-0-1-3,potionfingers:ring,scalinghealth:heartdust-0-16-32,scalinghealth:crystalshard-0-2-8,iron_shovel,iron_pickaxe,iron_axe,iron_sword,iron_hoe,chainmail_helmet,chainmail_chestplate,chainmail_leggings,chainmail_boots,iron_helmet,iron_chestplate,iron_leggings,iron_boots,cookie-0-6,enchanted_book,iceandfire:armor_silver_metal_helmet,iceandfire:armor_silver_metal_chestplate,iceandfire:armor_silver_metal_leggings,iceandfire:armor_silver_metal_boots,spartanweaponry:dagger_bronze,spartanweaponry:longsword_bronze,spartanweaponry:katana_bronze,spartanweaponry:saber_bronze,spartanweaponry:rapier_bronze,spartanweaponry:greatsword_bronze,spartanweaponry:hammer_bronze,spartanweaponry:warhammer_bronze,spartanweaponry:spear_bronze,spartanweaponry:halberd_bronze,spartanweaponry:pike_bronze,spartanweaponry:lance_bronze,spartanweaponry:longbow_bronze,spartanweaponry:crossbow_bronze,spartanweaponry:throwing_knife_bronze,spartanweaponry:throwing_axe_bronze,spartanweaponry:javelin_bronze,spartanweaponry:boomerang_bronze,spartanweaponry:battleaxe_bronze,spartanweaponry:mace_bronze,xat:glowing_ingot-0-1-3,xat:ender_tiara,bountifulbaubles:spectralsilt-0-1-3,potionfingers:ring,scalinghealth:heartdust-0-16-32,scalinghealth:crystalshard-0-2-8,iron_shovel,iron_pickaxe,iron_axe,iron_sword,iron_hoe,chainmail_helmet,chainmail_chestplate,chainmail_leggings,chainmail_boots,iron_helmet,iron_chestplate,iron_leggings,iron_boots,cookie-0-6,enchanted_book,spartanweaponry:dagger_bronze,spartanweaponry:longsword_bronze,spartanweaponry:katana_bronze,spartanweaponry:saber_bronze,spartanweaponry:rapier_bronze,spartanweaponry:greatsword_bronze,spartanweaponry:hammer_bronze,spartanweaponry:warhammer_bronze,spartanweaponry:spear_bronze,spartanweaponry:halberd_bronze,spartanweaponry:pike_bronze,spartanweaponry:lance_bronze,spartanweaponry:longbow_bronze,spartanweaponry:crossbow_bronze,spartanweaponry:throwing_knife_bronze,spartanweaponry:throwing_axe_bronze,spartanweaponry:javelin_bronze,spartanweaponry:boomerang_bronze,spartanweaponry:battleaxe_bronze,spartanweaponry:mace_bronze,spartanweaponry:scythe_bronze
-      permittedentities:
-        B:EntityZombiePiranha: false
+        S:"Always Infernal Entities":
+          add:
+            - minecraft:wither
+        S:"Entity Blacklist":
+          add:
+            - mod_lavacow:zombiepiranha
 
   - type: cfg_patch
     file: config/trinkets/Trinkets_And_Baubles.cfg
