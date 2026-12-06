@@ -9,6 +9,7 @@ It ships in <folder>/parasited_updater/ and installs into <folder>, i.e. the fol
 Start it with update_onWindows.bat (Windows, double click) or update_onLinux.sh, or directly:
     python3 parasited_updater.py                 # install / update to the latest release
     python3 parasited_updater.py --tag Oct26-2026
+    python3 parasited_updater.py --zip "RLCraft Parasited.zip"   # install a local zip instead of a GitHub release
     python3 parasited_updater.py --yes           # don't ask for confirmation at each step
     python3 parasited_updater.py --reconfigure   # redo the first-run questions
     python3 parasited_updater.py --dir /path/to/folder
@@ -230,13 +231,15 @@ def find_asset(release, base):
     raise FileNotFoundError(f"Release {tag} has no asset for pack '{base}'. Available: {', '.join(sorted(names))}")
 
 
-def fetch_patchers(tag, cache_dir: Path):
+def fetch_patchers(ref, cache_dir: Path, refresh=False):
     """The patcher modules from this repo at the release tag - the same code that built the configpacks."""
-    target = cache_dir / f"patchers_{tag}" / "patchers"
+    target = cache_dir / f"patchers_{ref}" / "patchers"
+    if refresh:
+        shutil.rmtree(target, ignore_errors=True)
     if target.is_dir() and any(target.glob("*.py")):
         return target.parent
     target.mkdir(parents=True, exist_ok=True)
-    listing = http_json(f"https://api.github.com/repos/{GITHUB_REPO}/contents/tools/patchers?ref={urllib.parse.quote(tag, safe='')}")
+    listing = http_json(f"https://api.github.com/repos/{GITHUB_REPO}/contents/tools/patchers?ref={urllib.parse.quote(ref, safe='')}")
     for entry in listing:
         if entry["name"].endswith(".py"):
             (target / entry["name"]).write_bytes(http_get(entry["download_url"]))
@@ -274,12 +277,19 @@ mod_ignore:{lst(cfg['mod_ignore'])}
 remove_mods:{lst(cfg['remove_mods'])}""")
 
 
-def first_run_wizard(cfg_path: Path, custom_dir: Path, tag):
+def first_run_wizard(cfg_path: Path, custom_dir: Path, tag, local_zip=None):
     import yaml
     print("\nFirst run - a few questions. You can change all of this later in " + str(cfg_path) + "\n")
     mode = choose("Is this a server or a client folder?", ["server", "client"])
-    release = release_info(tag)
-    pack = choose("Which pack?", pack_choices(release))
+    if local_zip:
+        release = None
+        guess = local_zip.stem.replace(" ", ".")
+        if tag and guess.endswith(f".{tag}"):
+            guess = guess[:-len(tag) - 1]
+        pack = ask("Which pack is this zip? Used for later updates from GitHub (e.g. RLCraft.Parasited or Dregora.Parasited)", guess)
+    else:
+        release = release_info(tag)
+        pack = choose("Which pack?", pack_choices(release))
     starter = custom_dir / "custom.yaml"
     if not starter.exists():
         starter.write_text(CUSTOM_STARTER)
@@ -573,6 +583,19 @@ def apply_custom(custom_dir: Path, target: Path, names, patchers_root: Path):
 
 # ---------------------------------------------------------------- main
 
+def patchers_for(local_zip, tag_arg, tag, cache_dir: Path):
+    """Release: patchers at its tag. Local zip: at --tag if given, else from the repo this script sits in
+    (overrides/parasited_updater/), else the newest ones on GitHub."""
+    if not local_zip:
+        return fetch_patchers(tag, cache_dir)
+    if tag_arg:
+        return fetch_patchers(tag_arg, cache_dir)
+    repo_tools = Path(__file__).resolve().parents[2] / "tools"
+    if (repo_tools / "patchers" / "__init__.py").is_file():
+        return repo_tools
+    return fetch_patchers("main", cache_dir, refresh=True)
+
+
 def default_target():
     """The folder above parasited_updater/ when run from there (shipped location, double click),
     otherwise the current folder."""
@@ -585,12 +608,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dir", help="folder to install into (default: the folder above parasited_updater/)")
     parser.add_argument("--tag", help="release tag to install (default: latest)")
+    parser.add_argument("--zip", help="install this local pack zip instead of downloading a release; "
+                                      "--tag then only names it and picks the patchers for custom changes")
     parser.add_argument("--yes", action="store_true", help="answer yes to every confirmation")
     parser.add_argument("--reconfigure", action="store_true", help="redo the first-run questions")
     args = parser.parse_args()
     AUTO_YES = args.yes
 
     print(SECURITY_NOTICE)
+    local_zip = Path(args.zip).expanduser().resolve() if args.zip else None
+    if local_zip and not local_zip.is_file():
+        sys.exit(f"{local_zip} not found.")
     target = Path(args.dir or default_target()).resolve()
     if target in (Path.home(), Path(target.anchor)):
         sys.exit(f"Refusing to install into {target} - run this inside your server/instance folder.")
@@ -612,28 +640,32 @@ def main():
     release = None
     fresh = args.reconfigure or not cfg_path.exists()
     if fresh:
-        cfg, release, _ = first_run_wizard(cfg_path, custom_dir, args.tag)
+        cfg, release, _ = first_run_wizard(cfg_path, custom_dir, args.tag, local_zip)
     else:
         cfg = load_config(cfg_path)
         if has_custom_patches(custom_dir, cfg["custom"]):
             ensure_dependencies(data_dir, need_jsonpatch=True)
     mode = cfg["mode"]
-    release = release or release_info(args.tag)
-    tag = release["tag_name"]
-
     tag_file = data_dir / "installed_tag.txt"
-    if tag_file.exists() and tag_file.read_text().strip() == tag and not fresh:
-        print(f"You already have {tag} installed.")
-        if not confirm("Reinstall it anyway?", default=False):
-            return
+    if local_zip:
+        tag = args.tag or f"local:{local_zip.name}"
+        zip_path = local_zip
+        print(f"[1/5] Using local zip {zip_path}")
+    else:
+        release = release or release_info(args.tag)
+        tag = release["tag_name"]
+        if tag_file.exists() and tag_file.read_text().strip() == tag and not fresh:
+            print(f"You already have {tag} installed.")
+            if not confirm("Reinstall it anyway?", default=False):
+                return
 
-    # 1. download
-    asset = find_asset(release, cfg["pack"])
-    zip_path = cache_dir / f"{tag}_{asset}".replace("/", "_")
-    if not confirm(f"[1/5] Downloading release {tag} ({asset}) from GitHub, OK?"):
-        sys.exit("Aborted.")
-    if not zip_path.exists():
-        download_file(f"https://github.com/{GITHUB_REPO}/releases/download/{urllib.parse.quote(tag, safe='')}/{urllib.parse.quote(asset)}", zip_path)
+        # 1. download
+        asset = find_asset(release, cfg["pack"])
+        zip_path = cache_dir / f"{tag}_{asset}".replace("/", "_")
+        if not confirm(f"[1/5] Downloading release {tag} ({asset}) from GitHub, OK?"):
+            sys.exit("Aborted.")
+        if not zip_path.exists():
+            download_file(f"https://github.com/{GITHUB_REPO}/releases/download/{urllib.parse.quote(tag, safe='')}/{urllib.parse.quote(asset)}", zip_path)
 
     # configpack selection on first run - needs the zip contents
     if fresh:
@@ -678,7 +710,7 @@ def main():
     if has_custom_patches(custom_dir, cfg["custom"]):
         if confirm(f"\n[5/5] Applying your custom changes ({', '.join(cfg['custom'])}), OK?"):
             try:
-                errors = apply_custom(custom_dir, target, cfg["custom"], fetch_patchers(tag, cache_dir))
+                errors = apply_custom(custom_dir, target, cfg["custom"], patchers_for(local_zip, args.tag, tag, cache_dir))
             except Exception as exc:
                 print(f"  ERROR: could not load the patchers: {exc}")
                 errors = 1
