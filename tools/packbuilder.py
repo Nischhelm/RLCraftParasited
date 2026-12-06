@@ -189,6 +189,9 @@ class PackBuilder:
         if tag_version:
             pack.version = tag_version
 
+        # A failed build must not leave an older zip behind that looks current
+        self._output_zip(pack, configpack_name).unlink(missing_ok=True)
+
         # Check build mode
         build_mode = pack.build_config.get('mode', 'configpack')
 
@@ -196,6 +199,12 @@ class PackBuilder:
             return self._build_as_modpack(pack, configpack_name, tag_version)
         else:
             return self._build_as_configpack(pack, configpack_name, tag_version)
+
+    def _output_zip(self, pack: ConfigPack, configpack_name: str) -> Path:
+        output_name = pack.build_config.get('output_name', f'{configpack_name}.zip')
+        if pack.version:
+            output_name = output_name.replace('{{version}}', pack.version)
+        return self.output_dir / output_name
 
     def _build_as_configpack(self, pack: ConfigPack, configpack_name: str, tag_version: Optional[str] = None, base_overrides_dir: Optional[Path] = None):
         """
@@ -232,13 +241,7 @@ class PackBuilder:
                     self._add_file(temp_dir, file_spec)
 
             # Create ZIP
-            output_name = pack.build_config.get('output_name', f'{configpack_name}.zip')
-
-            # Replace {{version}} in output_name if version is available
-            if pack.version:
-                output_name = output_name.replace('{{version}}', pack.version)
-
-            output_zip = self.output_dir / output_name
+            output_zip = self._output_zip(pack, configpack_name)
 
             print(f"  Creating ZIP: {output_zip.name}")
             self._create_zip(temp_dir, output_zip)
@@ -300,13 +303,7 @@ class PackBuilder:
                 self._build_and_include_configpacks(temp_dir, build_configpacks, configpacks_dest, tag_version, configpack_name)
 
             # 4. Create ZIP
-            output_name = pack.build_config.get('output_name', f'{configpack_name}.zip')
-
-            # Replace {{version}} in output_name if version is available
-            if pack.version:
-                output_name = output_name.replace('{{version}}', pack.version)
-
-            output_zip = self.output_dir / output_name
+            output_zip = self._output_zip(pack, configpack_name)
 
             print(f"  Creating ZIP: {output_zip.name}")
             self._create_zip(temp_dir, output_zip)
@@ -400,14 +397,18 @@ class PackBuilder:
         print(f"Building {len(configpacks)} configpack(s): {', '.join(configpacks)}\n")
 
         results = []
+        failed = []
         for name in configpacks:
             try:
                 zip_path = self.build(name, tag_version)
                 results.append(zip_path)
                 print()  # Blank line between builds
             except Exception as e:
+                failed.append(name)
                 print(f"✗ Failed to build {name}: {e}\n")
 
+        if failed:
+            raise RuntimeError(f"{len(failed)} of {len(configpacks)} configpack(s) failed to build: {', '.join(failed)}")
         return results
 
     def _replace_version_template(self, patch: Dict[str, Any], version: str):
