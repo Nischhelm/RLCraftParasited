@@ -145,6 +145,7 @@
     {"projectID": 318872, "fileID": 3146596, "required": true, "fileName": "Charm-1.12.2-1.4.1"},
     {"projectID": 319264, "fileID": 2698971, "required": true, "fileName": "LoadingScreens-1.12.2-0.3.1"},
     {"projectID": 319746, "fileID": 2701067, "required": true, "fileName": "craftablechainmail-1.0"},
+    {"projectID": 321792, "fileID": 5225456, "required": true, "fileName": "AquaAcrobatics-1.15.4"},
     {"projectID": 326400, "fileID": 2911713, "required": true, "fileName": "LycanitesMobs32X"},
     {"projectID": 326778, "fileID": 3727649, "required": true, "fileName": "jappabp-1.2-mc1.12"},
     {"projectID": 327277, "fileID": 8645496, "required": true, "fileName": "bubble_columns_backport-1.0.7"},
