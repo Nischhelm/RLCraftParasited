@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import List, Dict, Any, Optional
 import yaml
 import shutil
+import datetime
 import zipfile
 import sys
 
@@ -35,6 +36,7 @@ class ConfigPack:
     files: Optional[List[Dict[str, Any]]]
     build_config: Dict[str, Any]
     inherits: Optional[str] = None  # Parent configpack name to inherit from
+    file_version: Optional[str] = None  # Version for {{version}} in output_name, if different from version
 
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> 'ConfigPack':
@@ -188,6 +190,12 @@ class PackBuilder:
         # Override pack version with tag_version if provided (Git tag takes precedence)
         if tag_version:
             pack.version = tag_version
+        elif pack.version == 'indev':
+            # Indev builds get the build date like release tags (indev-Dec6-2026), the filename keeps plain "indev"
+            today = datetime.date.today()
+            month = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][today.month - 1]
+            pack.file_version = pack.version
+            pack.version = f'indev-{month}{today.day}-{today.year}'
 
         # A failed build must not leave an older zip behind that looks current
         self._output_zip(pack, configpack_name).unlink(missing_ok=True)
@@ -202,8 +210,9 @@ class PackBuilder:
 
     def _output_zip(self, pack: ConfigPack, configpack_name: str) -> Path:
         output_name = pack.build_config.get('output_name', f'{configpack_name}.zip')
-        if pack.version:
-            output_name = output_name.replace('{{version}}', pack.version)
+        file_version = pack.file_version or pack.version
+        if file_version:
+            output_name = output_name.replace('{{version}}', file_version)
         return self.output_dir / output_name
 
     def _build_as_configpack(self, pack: ConfigPack, configpack_name: str, tag_version: Optional[str] = None, base_overrides_dir: Optional[Path] = None):
