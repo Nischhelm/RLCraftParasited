@@ -35,12 +35,15 @@ class ConfigPack:
     patches: List[Dict[str, Any]]
     files: Optional[List[Dict[str, Any]]]
     build_config: Dict[str, Any]
-    inherits: Optional[str] = None  # Parent configpack name to inherit from
+    inherits: Optional[List[str]] = None  # Parent configpack names, merged in order
     file_version: Optional[str] = None  # Version for {{version}} in output_name, if different from version
 
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> 'ConfigPack':
         """Create ConfigPack from dictionary."""
+        inherits = data.get('inherits') or []
+        if isinstance(inherits, str):
+            inherits = [inherits]
         return cls(
             name=data.get('name', 'Unknown'),
             version=data.get('version'),
@@ -48,7 +51,7 @@ class ConfigPack:
             patches=data.get('patches', []),
             files=data.get('files', []),
             build_config=data.get('build', {}),
-            inherits=data.get('inherits')
+            inherits=inherits
         )
 
 
@@ -123,11 +126,11 @@ class PackBuilder:
 
         # Handle inheritance
         if pack.inherits:
-            self.log(f"  → Inheriting from: {pack.inherits}")
-            parent = self.load_configpack(
-                pack.inherits,
-                _inheritance_chain + [name]
-            )
+            self.log(f"  → Inheriting from: {', '.join(pack.inherits)}")
+            parent = None
+            for parent_name in pack.inherits:
+                loaded = self.load_configpack(parent_name, _inheritance_chain + [name])
+                parent = loaded if parent is None else self._merge_configpacks(parent, loaded)
             pack = self._merge_configpacks(parent, pack)
 
         return pack
@@ -153,7 +156,7 @@ class PackBuilder:
             patches=parent.patches + child.patches,  # Parent patches first, then child (last wins)
             files=(parent.files or []) + (child.files or []),
             build_config={**parent.build_config, **child.build_config},  # Child overrides parent
-            inherits=None  # Inheritance already resolved
+            inherits=[]  # Inheritance already resolved
         )
 
     def list_configpacks(self) -> List[str]:
