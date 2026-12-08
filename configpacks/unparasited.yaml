@@ -63,7 +63,7 @@ patches:
     description: "Remove LC phase lock"
     changes:
       general.The Lost Cities:
-        I:"Portal Phase Lock (Mixin Toggle)": -1
+        I:"Portal Phase Lock (MixinToggle)": -1
 
   - type: json_patch
     file: config/CustomMainMenu/mainmenu.json
