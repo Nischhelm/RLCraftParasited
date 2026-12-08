@@ -2416,7 +2416,6 @@ patches:
           add:
             - lightningBolt
         B:"Fix Biomes O Plenty Door Duplication": true
-        I:"Teleportation Underneath chance 0 to 100": 1
         D:"Underground Mimic Chance": 0.05
         I:"Underground Mimic Dimensions":
           add:
