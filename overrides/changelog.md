@@ -1,7 +1,49 @@
 --- Dec XX 2026 ---
 
+New performance test update by landon. use new java and some newer mods
+
+Mods
+    Added Aqua Acrobatics
+        1.13+ swimming, but still intentionally slow af. might need tweaking
+    Switched Quark to Quark RotN for unknown gainz
+    Updated NischiTweaker
+        enchantments work on thrown spartan weapons now
+        fixed some ebwiz stuff with support from off1cal, thanks!
+            ebwiz wand tooltips show which wand upgrades were applied
+            fixed some sticky infernal mobs crashing with some spells
+            fixed life drain and ring of leeching healing when hitting target dummies
+        fixed bucketed book wyrms instantly digesting levels when placed down repeatedly
+        only monsters despawn by horizontal distance now, pixie farms work again
+    Updated Socketed, Socketed Standard Expansion, RLSocketed and Distinct Socket Descriptions to 1.1.0
+    Updated Defenders and Nanonaitors Arsenal
+        morning star got an extra smash skill ig
+    Updated SoManyEnchantments, MindPalaces, FermiumBooter, PotionControl, EnchantmentControl, Wearable Backpacks, Everything Nunchaku, CarbonConfig
+
 Config
     Wither Ash no longer drops from withers and wither skeletons, instead craft it from wither shards
+    Woodcutting only has 10 levels now
+    Dragon's Eye now also finds the dragon den ores (charred ruby, frozen sapphire, crackled amethyst)
+    Sword enchantments from SME, Better Survival, Charm and DDD can now go on throwing weapons
+    Mine spell no longer mines the rooty dirt under dynamic trees
+    Disabled the Trinkets and Baubles bleed effect, couldnt be gotten anyway
+    Fixed Lost Cities starting evolution points starting like 25% too high
+    Fixed Ghast Tear gem and Draconic combination regeneration/health boost running out between refreshes
+
+Scripts
+    Added Compacted Bones block, crafted from 9 bones
+    Paper can be crafted from 3 sugar cane in any shape
+    
+
+Configpacks
+    New Performance configpack: Thallium.zip (WIP, for ppl who want to test)
+        Performance update by Landon, runs the game on a newer Java version
+        Voxtavium replaces OptiFine, VintageFix replaces FoamFix, Alfheim replaces Phosphor, 
+        adds Gnetum, CITForNBT and ThalliumFixes
+        removes EntityCulling and ParticleCulling
+        for now it's missing Fancy Block Particles and Chunk Animator
+            -- not compatible with OptiFine --
+    Unparasited: fixed the Lost Cities portal phase lock not getting removed (thanks Hunri II for report!)
+
 
 --- Nov 30 2026 --- #2 servercrashfix
 
