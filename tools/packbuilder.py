@@ -18,6 +18,8 @@ import yaml
 import shutil
 import datetime
 import zipfile
+import hashlib
+import urllib.request
 import sys
 
 # Add tools directory to path for imports
@@ -518,6 +520,15 @@ class PackBuilder:
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, dest)
 
+            elif patch_type == 'file_download':
+                dest_rel = patch.get('destination')
+                if not patch.get('url') or not patch.get('sha256') or not dest_rel:
+                    raise ValueError("file_download requires 'url', 'sha256' and 'destination'")
+
+                dest = target_dir / dest_rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(self._download(patch['url'], patch['sha256']), dest)
+
             elif patch_type == 'folder_add':
                 # folder_add: Copy entire folder recursively from configpacks/_files/ to temp
                 source_rel = patch.get('source')
@@ -697,6 +708,15 @@ class PackBuilder:
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, dest)
 
+            elif patch_type == 'file_download':
+                dest_rel = patch.get('destination')
+                if not patch.get('url') or not patch.get('sha256') or not dest_rel:
+                    raise ValueError("file_download requires 'url', 'sha256' and 'destination'")
+
+                dest = target_dir / "overrides" / dest_rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(self._download(patch['url'], patch['sha256']), dest)
+
             elif patch_type == 'folder_add':
                 # folder_add: Copy entire folder to overrides/
                 source_rel = patch.get('source')
@@ -869,6 +889,29 @@ class PackBuilder:
         else:
             raise ValueError(f"Unknown file type: {file_type}")
 
+    def _download(self, url: str, sha256: str) -> Path:
+        """Download url into the download cache (keyed by sha256) and return the cached file."""
+        sha256 = sha256.lower()
+        cache_dir = self.output_dir / ".download_cache"
+        cached = cache_dir / sha256
+        if cached.exists():
+            return cached
+
+        print(f"  Downloading: {url}")
+        request = urllib.request.Request(url, headers={'User-Agent': 'packbuilder'})
+        with urllib.request.urlopen(request, timeout=120) as response:
+            data = response.read()
+
+        actual = hashlib.sha256(data).hexdigest()
+        if actual != sha256:
+            raise ValueError(f"sha256 mismatch for {url}: expected {sha256}, got {actual}")
+
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        tmp = cached.with_suffix('.tmp')
+        tmp.write_bytes(data)
+        tmp.replace(cached)
+        return cached
+
     def _create_zip(self, source_dir: Path, output_zip: Path):
         """
         Create a ZIP file from a directory.
@@ -910,7 +953,7 @@ class PackBuilder:
                     print(f"  ✗ Patch {i} missing 'type' field")
                     return False
 
-                if 'file' not in patch and patch['type'] not in ['file_add', 'file_replace', 'folder_add', 'file_delete']:
+                if 'file' not in patch and patch['type'] not in ['file_add', 'file_replace', 'folder_add', 'file_delete', 'file_download']:
                     print(f"  ✗ Patch {i} missing 'file' field")
                     return False
 
@@ -926,6 +969,12 @@ class PackBuilder:
                     source = self.configpacks_dir / "_files" / patch.get('source', '')
                     if not source.exists():
                         print(f"  ✗ Patch {i}: Source file not found: {source}")
+                        return False
+
+                if patch['type'] == 'file_download':
+                    missing = [k for k in ['url', 'sha256', 'destination'] if not patch.get(k)]
+                    if missing:
+                        print(f"  ✗ Patch {i}: file_download missing {', '.join(missing)}")
                         return False
 
                 # Check if folders exist for folder_add
