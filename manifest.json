@@ -290,7 +290,8 @@
     {"projectID": 1814589, "fileID": 10123653, "required": true, "fileName": "Distinct-Socket-Descriptions-1.1.0"},
     {"projectID": 1815124, "fileID": 9724274, "required": true, "fileName": "DansBridges-1.1.0"},
     {"projectID": 1818378, "fileID": 9712771, "required": true, "fileName": "jappaZVillFix"},
-    {"projectID": 1823518, "fileID": 9933625, "required": true, "fileName": "AntiqueCities-1.2.2.1"}
+    {"projectID": 1823518, "fileID": 9933625, "required": true, "fileName": "AntiqueCities-1.2.2.1"},
+    {"projectID": 1859904, "fileID": 10123702, "required": true, "fileName": "worldgen_mixins-1.12.2-1.0.3"}
   ],
   "indev": [
     {"projectID": 734347, "fileID": 6518808, "required": true, "fileName": "RLTweaker-1.12.2-0.7.5"},
