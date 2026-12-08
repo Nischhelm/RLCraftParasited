@@ -27,3 +27,15 @@ Afterward you can run `bash parasited_server/server_start.sh` whenever you want 
 **Note**: Don't just unzip the installer zip, use the files of an installed **_Client_**!
 
 Important: Remove Optifine from /mods if you downloaded it already. Servers won't work with OptiFine.
+
+### Thallium configpack
+
+With Thallium.zip installed the normal start doesn't work anymore (the server crashes right away on Java 8).
+Install as above, then start with `bash parasited_server/server_start_thallium.sh` (Windows: double click `parasited_server\server_start_thallium.bat`)
+instead of `server_start.sh`.
+
+- It needs **Java 21 or newer**. If that isn't your default `java`, point the script to it:
+  `JAVA=/path/to/java21/bin/java bash parasited_server/server_start_thallium.sh`
+  (Windows: `set "JAVA=C:\path\to\jdk-21\bin\java.exe"` before running the .bat, or edit the .bat)
+- `server_install.py` still needs Java 8 for the Forge installer.
+- Voxtavium (the OptiFine replacement) is client-only, the script disables it in /mods automatically.
