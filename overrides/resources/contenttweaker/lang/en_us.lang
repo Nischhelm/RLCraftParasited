@@ -19,6 +19,7 @@ block.contenttweaker.rune_bench.name=Socketing Workbench
 tile.contenttweaker.rune_bench.name=Socketing Workbench
 block.contenttweaker.bone_pile.name=Bone Pile
 tile.contenttweaker.bone_pile.name=Bone Pile
+tile.contenttweaker.compacted_bones.name=Compacted Bones
 fluid.carrot_juice=Carrot Soup
 attribute.name.xat.entityMagic.regen=Mana Regeneration
 item.contenttweaker.rlmusic_blight.name=§5Blight

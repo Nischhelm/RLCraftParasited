@@ -2183,3 +2183,9 @@ recipes.addShapeless("oreDict10", <lycanitesmobs:ashencrystal>,[<lycanitesmobs:a
 recipes.addShapeless("oreDict11", <lycanitesmobs:ashenstone> * 9, [<minecraft:magma>,<ore:cobblestone>,<ore:cobblestone>,<ore:cobblestone>,<ore:cobblestone>,<ore:cobblestone>,<ore:cobblestone>,<ore:cobblestone>, <ore:cobblestone>]);
 recipes.addShapeless("oreDict12", <lycanitesmobs:streamcrystal>,[<lycanitesmobs:streamstone>, <ore:glowstone>]);
 recipes.addShapeless("oreDict13", <lycanitesmobs:streamstone> * 9, [<ore:stone>,<ore:stone>,<ore:stone>,<ore:stone>,<ore:gemLapis>,<ore:stone>,<ore:stone>,<ore:stone>,<ore:stone>]);
+
+recipes.addShaped("compacted_bones", <contenttweaker:compacted_bones>, [
+  [<minecraft:bone>,<minecraft:bone>,<minecraft:bone>],
+  [<minecraft:bone>,<minecraft:bone>,<minecraft:bone>],
+  [<minecraft:bone>,<minecraft:bone>,<minecraft:bone>]]);
+recipes.addShapeless("compacted_bones_uncraft", <minecraft:bone> * 9, [<contenttweaker:compacted_bones>]);

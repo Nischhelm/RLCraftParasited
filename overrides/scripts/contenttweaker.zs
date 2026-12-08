@@ -33,6 +33,14 @@ bonePile.blockResistance = 0.5;
 bonePile.blockSoundType = <soundtype:stone>;
 bonePile.register();
 
+var compactedBones = VanillaFactory.createBlock("compacted_bones", <blockmaterial:rock>);
+compactedBones.toolClass = "pickaxe";
+compactedBones.toolLevel = 0;
+compactedBones.blockHardness = 2.0;
+compactedBones.blockResistance = 2.0;
+compactedBones.blockSoundType = <soundtype:stone>;
+compactedBones.register();
+
 var SteelAlloy = VanillaFactory.createItem("steel_alloy");
 SteelAlloy.register();
 
