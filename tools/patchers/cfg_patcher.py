@@ -35,7 +35,10 @@ class CfgPatcher:
         lines = file_path.read_text().splitlines()
 
         # Parse the config structure
+        self.added_keys = []
         modified_lines = self._apply_changes(lines, patch['changes'])
+        for section, key in self.added_keys:
+            print(f"  ⚠ WARNING: {patch['file']}: key not found, added as new key: [{section}] {key}")
 
         # Write back
         file_path.write_text('\n'.join(modified_lines) + '\n')
@@ -137,10 +140,13 @@ class CfgPatcher:
         list_key = None
         applied_keys = {}  # Track which keys have been applied per section
         seen_sections = set()  # Track which sections exist in the file
+        commented_sections = set()  # Sections with comments are options, the others are maps (adding keys is normal)
         i = 0
 
         while i < len(lines):
             line = lines[i]
+            if section_stack and line.strip().startswith('#'):
+                commented_sections.add('.'.join(section_stack))
 
             # Copy lists we don't patch verbatim: object lists (C:"Key" < { ... } >)
             # contain bare braces that must not be read as section boundaries
@@ -207,6 +213,8 @@ class CfgPatcher:
                                 if isinstance(value, bool):
                                     value = str(value).lower()
                                 result.append(f"{key_indent}{key}={value}")
+                            if current_section in commented_sections:
+                                self.added_keys.append((current_section, key))
 
                     section_stack.pop()
                 result.append(line)
