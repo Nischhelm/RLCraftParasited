@@ -1,0 +1,150 @@
+name: "Thallium"
+version: "1.0.0"
+description: "Test build: Thallium Relauncher, ThalliumFixes, Voxtavium and CIT for NBT instead of OptiFine. Extract before the first start and again after every pack update."
+
+patches:
+  - type: file_add
+    source: thallium/readme.md
+    destination: readme.md
+    description: "Readme"
+
+  - type: json_patch
+    file: config/mod-director/optifine.url.json
+    description: "OptiFine optional and unchecked by default. side stays CLIENT so servers never download it"
+    changes:
+      - op: add
+        path: /installationPolicy/optionalKey
+        value: "optifine"
+      - op: add
+        path: /installationPolicy/selectedByDefault
+        value: false
+      - op: replace
+        path: /installationPolicy/description
+        value: "Not compatible with Thallium/Voxtavium, leave unchecked"
+
+  - type: file_add
+    source: thallium/config/mod-director/thallium.bundle.json
+    destination: config/mod-director/thallium.bundle.json
+    description: "mod-director disables an already downloaded OptiFine and deletes mods replaced by Thallium/Voxtavium/VintageFix/Alfheim (particleculling, EntityCulling, RenderLib, ChunkAnimator, FancyBlockParticles, FoamFix, Phosphor, OptifineCITPatch)"
+
+  - type: file_download
+    url: "https://codeberg.org/landon9999/thallium-relauncher/releases/download/v1.0-RC_1/%21%21%21%21thalliumrelauncher-v1.0%20-%20RC%201.jar"
+    sha256: 9a197b1c316f021e1da2665d011c01933dfc4cb4d37b17bd1f99c0bff7376818
+    destination: "mods/!!!!thalliumrelauncher-v1.0 - RC 1.jar"
+    description: "Thallium Relauncher"
+
+  - type: file_download
+    url: "https://codeberg.org/landon9999/thallium-fixes/releases/download/v0.4/ThalliumFixes-0.4.jar"
+    sha256: 31c116572cbf4b513bed1beb9e59712989ec2d9a8234690f0ef5738103ebe3ac
+    destination: mods/ThalliumFixes-0.4.jar
+    description: "ThalliumFixes"
+
+  - type: file_download
+    url: "https://codeberg.org/landon9999/Voxtavium/releases/download/v1.0-RC_2/voxtavium-forge-1.12.2-v1.0%20-%20RC%202.jar"
+    sha256: 74f37483c5b8a7efb32dfd95f5b04bfee7143f33a9dd8dc2106d85cd961e826a
+    destination: "mods/voxtavium-forge-1.12.2-v1.0 - RC 2.jar"
+    description: "Voxtavium (replaces OptiFine)"
+
+  - type: file_download
+    url: "https://mediafilez.forgecdn.net/files/9482/614/citnbt-0.4.0.jar"
+    sha256: 29a9d21e20ac39dd6dfa2e0387faa129dc9568860adf7e6c2b24c1bb8f4d53f4
+    destination: mods/citnbt-0.4.0.jar
+    description: "CIT for NBT (replaces OptiFine CIT), curseforge 1298387/9482614"
+
+  - type: file_download
+    url: "https://mediafilez.forgecdn.net/files/9072/529/vintagefix-0.7.2.jar"
+    sha256: 33a16df8fe94bb625a41bc20d7d3d4629b63c6a53e95119715db5e969982b65b
+    destination: "mods/vintagefix-0.7.2.jar"
+    description: "VintageFix (replaces FoamFix), curseforge 871198/9072529"
+
+  - type: file_download
+    url: "https://mediafilez.forgecdn.net/files/7455/761/%21Red-Core-MC-1.8-1.12-0.7.1.jar"
+    sha256: 9935912816062ca46a2ecd020d813ee2dde8e6b228daec068b465eb72ea51368
+    destination: "mods/!Red-Core-MC-1.8-1.12-0.7.1.jar"
+    description: "Red Core (Alfheim dependency), curseforge 873867/7455761"
+
+  - type: file_download
+    url: "https://mediafilez.forgecdn.net/files/6687/458/Alfheim-1.6.jar"
+    sha256: 730bb0425c97d394c86712e27f71c93069d5b95877bd54f70fc56235eeef33ef
+    destination: "mods/Alfheim-1.6.jar"
+    description: "Alfheim 1.6 (replaces Phosphor), curseforge 910715/6687458"
+
+  - type: file_download
+    url: "https://mediafilez.forgecdn.net/files/8095/729/gnetum-1.4.3.jar"
+    sha256: d500681e303ac0a3ae1749ef4921aaddf8a06bd61bf1b1e421806ac38c0fa714
+    destination: "mods/gnetum-1.4.3.jar"
+    description: "Gnetum, curseforge 1220460/8095729"
+
+  - type: file_add
+    source: thallium/config/thalliumrelauncher.cfg
+    destination: config/thalliumrelauncher.cfg
+    description: "Thallium Relauncher config"
+
+  - type: file_add
+    source: thallium/config/thalliumrelauncher-early.json
+    destination: config/thalliumrelauncher-early.json
+    description: "Thallium Relauncher early config (extensible enums)"
+
+  - type: file_add
+    source: thallium/config/thalliumrelauncher.json
+    destination: config/thalliumrelauncher.json
+    description: "Thallium Relauncher memory and JVM settings"
+
+  - type: file_add
+    source: thallium/config/vintagefix.properties
+    destination: config/vintagefix.properties
+    description: "VintageFix config"
+
+  - type: file_add
+    source: thallium/config/gnetum.json
+    destination: config/gnetum.json
+    description: "Gnetum: max fps 90"
+
+  - type: folder_add
+    source: thallium/config/thalliumfixes
+    destination: config/thalliumfixes
+    description: "ThalliumFixes config"
+
+  - type: folder_add
+    source: thallium/config/voxtavium
+    destination: config/voxtavium
+    description: "Voxtavium config and shader settings"
+
+  - type: cfg_patch
+    file: config/fermiummixins.cfg
+    description: "disable eigencraft outdated chunk data patch thalliumfixes has that too"
+    changes:
+      "general.vanilla config":
+        B:"MC-119971 Outdated Chunk Data Patch (Vanilla)": false
+
+  - type: cfg_patch
+    file: config/eaglemixins.cfg
+    description: "disable fog fixes, ThalliumFixes handles BoP/Dynamic Surroundings fog"
+    changes:
+      "general.mixin toggles":
+        B:"Faster Fog (Biomes O' Plenty)": false
+        B:"Render Distance Fog Fix (Dynamic Surroundings)": false
+
+  - type: cfg_patch
+    file: config/rltweaker.cfg
+    description: "disable Fancy Block Particles compat, FBP gets removed"
+    changes:
+      "general.client.fancy block particles":
+        B:ENABLED: false
+
+  - type: cfg_patch
+    file: config/betterbiomeblend.cfg
+    description: "higher biome blend radius"
+    changes:
+      general:
+        I:"Blend Radius": 10
+
+  - type: cfg_patch
+    file: config/betterfoliage.cfg
+    description: "disable render layer adjustments"
+    changes:
+      "general.global":
+        B:"Render Layer Adjustments": false
+
+build:
+  output_name: "Thallium.zip"

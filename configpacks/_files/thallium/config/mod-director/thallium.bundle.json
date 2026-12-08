@@ -1,0 +1,64 @@
+{
+	"modify": [
+		{
+			"folder": "mods",
+			"fileName": "OptiFine_1.12.2_HD_U_G5.jar",
+			"disable": true,
+			"comment": "OptiFine is not compatible with Thallium/Voxtavium"
+		},
+		{
+			"folder": "mods",
+			"fileName": "particleculling-1.12.2-v1.4.3.jar",
+			"delete": true,
+			"comment": "Not compatible with Thallium/Voxtavium"
+		},
+		{
+			"folder": "mods",
+			"fileName": "ChunkAnimator-1.12.2-1.2.1.jar",
+			"delete": true,
+			"comment": "Replaced by Voxtavium"
+		},
+		{
+			"folder": "mods",
+			"fileName": "FancyBlockParticles-1.12.x-2.4.1.jar",
+			"delete": true,
+			"comment": "Removed for performance"
+		},
+		{
+			"folder": "mods",
+			"fileName": "EntityCulling-1.12.2-6.5.0.jar",
+			"delete": true,
+			"comment": "Replaced by Voxtavium entity culling"
+		},
+		{
+			"folder": "mods",
+			"fileName": "RenderLib-1.12.2-1.4.5.jar",
+			"delete": true,
+			"comment": "Library of EntityCulling"
+		},
+		{
+			"folder": "mods",
+			"fileName": "foamfix-0.10.15-1.12.2.jar",
+			"delete": true,
+			"comment": "Replaced by VintageFix and ThalliumFixes"
+		},
+		{
+			"folder": "mods",
+			"fileName": "phosphor-1.12.2-0.2.6+build50-universal.jar",
+			"delete": true,
+			"comment": "Replaced by Alfheim"
+		},
+		{
+			"folder": "mods",
+			"fileName": "PhosphorCrashFix-1.12.2-1.0.0.jar",
+			"delete": true,
+			"comment": "Replaced by Alfheim"
+		},
+		{
+			"folder": "mods",
+			"fileName": "OptifineCITPatch-1.0.5.jar",
+			"delete": true,
+			"comment": "Replaced by CIT for NBT"
+		}
+	]
+}

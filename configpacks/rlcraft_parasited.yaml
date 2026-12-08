@@ -13,6 +13,7 @@ build:
     - allblightinfernalchampions
     - noflyzone
     - startingraces
+    - thallium
   configpacks_dest: "overrides"
   include:
     - manifest.json
