@@ -106,3 +106,7 @@ var SapphireEpic = VanillaFactory.createItem("sapphire_gem_epic");
 SapphireEpic.glowing = true;
 SapphireEpic.rarity = "EPIC";
 SapphireEpic.register();
+
+// RLCraft Bliss and Blight music disks
+VanillaFactory.createRecord("rlmusic_bliss");
+VanillaFactory.createRecord("rlmusic_blight");
