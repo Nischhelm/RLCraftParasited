@@ -435,6 +435,7 @@ recipes.removeByRecipeName("variedcommodities:mithril_legs_0");
 recipes.removeByRecipeName("variedcommodities:demonic_legs_0");
 recipes.removeByRecipeName("variedcommodities:mithril_boots_0");
 recipes.removeByRecipeName("variedcommodities:demonic_boots_0");
+recipes.removeByRecipeName("minecraft:paper"); // 3 sugarcane in a row
 
 recipes.addShapeless("rec1",<antiqueatlas:empty_antique_atlas>,[<minecraft:writable_book>,<minecraft:compass>]);
 
@@ -535,6 +536,7 @@ recipes.addShaped("rec20",<mujmajnkraftsbettersurvival:itemstonehammer>,
 //recipes.addShapeless("rec21",<minecraft:paper>*3,[<minecraft:log:2>]);
 
 recipes.addShapeless("rec21test",<minecraft:paper>*4,[<minecraft:log:2>,<minecraft:log:2>]);
+recipes.addShapeless("rec21paper",<minecraft:paper>*3,[<minecraft:reeds>,<minecraft:reeds>,<minecraft:reeds>]);
 
 recipes.addShaped("rec22",<qualitytools:emerald_ring>,
  [[null,<minecraft:emerald>,null],
