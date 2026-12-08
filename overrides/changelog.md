@@ -29,6 +29,9 @@ Config
     Fixed Lost Cities starting evolution points starting like 25% too high
     Fixed Ghast Tear gem and Draconic combination regeneration/health boost running out between refreshes
 
+Resourcepacks
+    Updated Animated Items for RLCraft and RLCraft 3D Mushrooms -> needs change in options.txt 
+
 Scripts
     Added Compacted Bones block, crafted from 9 bones
     Paper can be crafted from 3 sugar cane in any shape
@@ -42,6 +45,7 @@ Configpacks
         removes EntityCulling and ParticleCulling
         for now it's missing Fancy Block Particles and Chunk Animator
             -- not compatible with OptiFine --
+        Includes experimental manual server scripts for this setup, no guarantees
     Unparasited: fixed the Lost Cities portal phase lock not getting removed (thanks Hunri II for report!)
 
 
