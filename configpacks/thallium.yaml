@@ -34,9 +34,9 @@ patches:
     description: "Thallium Relauncher"
 
   - type: file_download
-    url: "https://codeberg.org/landon9999/thallium-fixes/releases/download/v0.4/ThalliumFixes-0.4.jar"
-    sha256: 31c116572cbf4b513bed1beb9e59712989ec2d9a8234690f0ef5738103ebe3ac
-    destination: mods/ThalliumFixes-0.4.jar
+    url: "https://codeberg.org/landon9999/thallium-fixes/releases/download/v0.5/ThalliumFixes-0.5.jar"
+    sha256: d50b02b495cca2170acd8dddb56c2b4b9f416ccdd4db2727c62f0e61bb0189b6
+    destination: mods/ThalliumFixes-0.5.jar
     description: "ThalliumFixes"
 
   - type: file_download
@@ -131,6 +131,13 @@ patches:
     changes:
       "general.client.fancy block particles":
         B:ENABLED: false
+
+  - type: cfg_patch
+    file: config/worldgen_mixins.cfg
+    description: "disable chunk render fix, its RenderGlobal mixin conflicts with Voxtavium's renderer"
+    changes:
+      general:
+        B:chunk_render: false
 
   - type: cfg_patch
     file: config/betterbiomeblend.cfg
