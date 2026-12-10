@@ -14,7 +14,12 @@
     ],
 	
     "blacklist": [
-
+      {
+        "item": "lycanitestweaks:hellfirecannon"
+      },
+      {
+        "item": "lycanitestweaks:devilgatlinggun"
+      }
     ],
     "qualities": [
       {
