@@ -121,10 +121,10 @@ furnace.addRecipe(<rustic:beeswax> * 1, <lycanitesmobs:veswax>, 0.35);
 furnace.addRecipe(<iceandfire:myrmex_desert_resin_glass> * 1, <iceandfire:myrmex_desert_resin_block>, 0.1);
 furnace.addRecipe(<iceandfire:myrmex_jungle_resin_glass> * 1, <iceandfire:myrmex_jungle_resin_block>, 0.1);
 
-furnace.addRecipe(<minecraft:iron_nugget> * 3, <locks:iron_lock:*>, 0.1);
-furnace.addRecipe(<contenttweaker:steel_nugget> * 3, <locks:steel_lock:*>, 0.1);
-furnace.addRecipe(<minecraft:gold_nugget> * 3, <locks:gold_lock:*>, 0.1);
-furnace.addRecipe(<variedcommodities:coin_diamond> * 3, <locks:diamond_lock:*>, 0.1);
+furnace.addRecipe(<minecraft:iron_ingot> * 2, <locks:iron_lock:*>, 0.7);
+furnace.addRecipe(<variedcommodities:ingot_steel> * 2, <locks:steel_lock:*>, 1);
+furnace.addRecipe(<minecraft:gold_ingot> * 2, <locks:gold_lock:*>, 1.0);
+furnace.addRecipe(<minecraft:diamond> * 2, <locks:diamond_lock:*>, 1.0);
 
 furnace.addRecipe(<betternether:cincinnasite> * 1, <betternether:cincinnasite_ore>, 1);
 furnace.addRecipe(<scalinghealth:crystalshard> * 1, <scalinghealth:crystalore>, 1);
