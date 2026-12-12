@@ -1,11 +1,16 @@
---- Dec XX 2026 ---
+--- Dec 13 2026 ---
 
-New performance test update by landon. use new java and some newer mods
+New performance update by Landon. Uses new java and some newer mods
+And oh yea we have a pack logo now :)
 
 Mods
     Added Aqua Acrobatics
         1.13+ swimming, but still intentionally slow af. might need tweaking
     Switched Quark to Quark RotN for unknown gainz
+    Added worldgen_mixins by silentstranger, pretty poggers
+        faster generation for better caves, mineshafts, doomlike+roguelike dungeons, clusters and recurrent complex structures
+        fixes chunks sometimes never rendering at high render distances
+        recurrent complex mazes will have a different layout
     Updated NischiTweaker
         enchantments work on thrown spartan weapons now
         fixed some ebwiz stuff with support from off1cal, thanks!
@@ -14,10 +19,14 @@ Mods
             fixed life drain and ring of leeching healing when hitting target dummies
         fixed bucketed book wyrms instantly digesting levels when placed down repeatedly
         only monsters despawn by horizontal distance now, pixie farms work again
-    Updated Socketed, Socketed Standard Expansion, RLSocketed and Distinct Socket Descriptions to 1.1.0
+        fixed a server crash with arrows/thrown stuff in bubble columns in unloaded chunks
+        guardians and drowned arent pushed around by bubble columns anymore
+        optifine-esque mob spawning performance improvements (only without optifine=on servers or on thallium)
+    Updated RLMixins and FermiumMixins for small performance gains
+    Updated Socketed (1.1.1), Socketed Standard Expansion, RLSocketed and Distinct Socket Descriptions to 1.1.0
     Updated Defenders and Nanonaitors Arsenal
         morning star got an extra smash skill ig
-    Updated SoManyEnchantments, MindPalaces, FermiumBooter, PotionControl, EnchantmentControl, Wearable Backpacks, Everything Nunchaku, CarbonConfig
+    Updated SoManyEnchantments, MindPalaces, FermiumBooter, PotionControl, EnchantmentControl, Wearable Backpacks, Everything Nunchaku, CarbonConfig, BHMenu, ArrowAccuracy
 
 Config
     Wither Ash no longer drops from withers and wither skeletons, instead craft it from wither shards
@@ -27,18 +36,20 @@ Config
     Mine spell no longer mines the rooty dirt under dynamic trees
     Disabled the Trinkets and Baubles bleed effect, couldnt be gotten anyway
     Fixed Lost Cities starting evolution points starting like 25% too high
+    Inkwell can now get Rune: Revival, Combo, Assassinate, Bash and Disarm
+    LycaTweaks Hellfire Cannon and Devil Gatling Gun now always get bauble qualities instead of sometimes bow qualities
     Fixed Ghast Tear gem and Draconic combination regeneration/health boost running out between refreshes
 
 Resourcepacks
     Updated Animated Items for RLCraft and RLCraft 3D Mushrooms -> needs change in options.txt 
 
 Scripts
-    Added Compacted Bones block, crafted from 9 bones
+    Added Compacted Bones block, crafted from 9 bones (thanks Iqury for the textures!)
     Paper can be crafted from 3 sugar cane in any shape
+    Locks now smelt into 2 ingots (or 2 diamonds) instead of 3 nuggets
     
-
 Configpacks
-    New Performance configpack: Thallium.zip (WIP, for ppl who want to test)
+    New Performance configpack: Thallium.zip (WIP, for ppl who want to test, no guarantees that its gonna work)
         Performance update by Landon, runs the game on a newer Java version
         Voxtavium replaces OptiFine, VintageFix replaces FoamFix, Alfheim replaces Phosphor, 
         adds Gnetum, CITForNBT and ThalliumFixes
@@ -47,7 +58,6 @@ Configpacks
             -- not compatible with OptiFine --
         Includes experimental manual server scripts for this setup, no guarantees
     Unparasited: fixed the Lost Cities portal phase lock not getting removed (thanks Hunri II for report!)
-
 
 --- Nov 30 2026 --- #2 servercrashfix
 
