@@ -140,6 +140,13 @@ patches:
         B:chunk_render: false
 
   - type: cfg_patch
+    file: config/normalasm.cfg
+    description: "disable FermiumASM model manager cleanup, it clears the model loader VintageFix keeps using for its dynamic model loading"
+    changes:
+      datastructures:
+        B:moreModelManagerCleanup: false
+
+  - type: cfg_patch
     file: config/betterbiomeblend.cfg
     description: "higher biome blend radius"
     changes:
