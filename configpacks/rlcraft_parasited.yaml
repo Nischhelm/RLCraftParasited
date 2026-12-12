@@ -18,6 +18,7 @@ build:
   include:
     - manifest.json
     - readme.md
+    - profileImage/logo.png
 
 # No patches - just build the base modpack
 patches:
@@ -28,6 +29,9 @@ patches:
   - op: replace
     path: /version
     value: "{{version}}"
+  - op: add
+    path: /image
+    value: "profileImage/logo.png"
 
 - type: json_patch
   file: config/CustomMainMenu/mainmenu.json

@@ -817,6 +817,7 @@ class PackBuilder:
             if source.exists():
                 self.log(f"Copying and patching: {item}")
                 if source.is_file():
+                    dest.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(source, dest)
                 else:
                     shutil.copytree(source, dest, dirs_exist_ok=True)
@@ -842,6 +843,7 @@ class PackBuilder:
                 self.log(f"Copying from _files: {item}")
                 dest = target_dir / item
                 if source_from_files.is_file():
+                    dest.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(source_from_files, dest)
                 else:
                     shutil.copytree(source_from_files, dest, dirs_exist_ok=True)
@@ -852,6 +854,7 @@ class PackBuilder:
                     self.log(f"Copying from base: {item}")
                     dest = target_dir / item
                     if source_from_base.is_file():
+                        dest.parent.mkdir(parents=True, exist_ok=True)
                         shutil.copy2(source_from_base, dest)
                     else:
                         shutil.copytree(source_from_base, dest, dirs_exist_ok=True)
