@@ -38,6 +38,27 @@
       "effectTarget": "self",
       "effectDuration": 60,
       "effectStrength": 3
+    },
+    {
+      "featureType": "projectile",
+      "levelMin": 3,
+      "projectileName": "doomfireball",
+      "projectileTrigger": "secondary",
+      "projectilePattern": "simple",
+      "cooldown": 20,
+      "count": 16,
+      "bonusDamage": 0,
+      "lycanitestweaks:requiresLastHitTarget": true,
+      "lycanitestweaks:attackRangedBehaviours": [
+        {
+          "type": "lycanitestweaks:initialShot",
+          "projectilePattern": "overhead",
+          "velocity": 0.5,
+          "inaccuracy": 4.0,
+          "spreadX": 3.0,
+          "spreadY": 2.0
+        }
+      ]
     }
   ]
 }
