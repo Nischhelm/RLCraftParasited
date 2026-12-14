@@ -81,7 +81,7 @@
   ],
   "peaceful": true,
   "farmable": true,
-  "summonable": false,
+  "summonable": true,
   "tameable": true,
   "mountable": false,
   "summonCost": 4,

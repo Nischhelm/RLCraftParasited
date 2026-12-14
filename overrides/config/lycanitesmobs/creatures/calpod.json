@@ -79,8 +79,8 @@
     "insectivore"
   ],
   "peaceful": false,
-  "summonable": false,
-  "tameable": false,
+  "summonable": true,
+  "tameable": true,
   "mountable": false,
   "summonCost": 4,
   "dungeonLevel": 2,

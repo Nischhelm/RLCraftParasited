@@ -77,8 +77,8 @@
     "frugivore"
   ],
   "peaceful": false,
-  "summonable": false,
-  "tameable": false,
+  "summonable": true,
+  "tameable": true,
   "mountable": false,
   "summonCost": 2,
   "dungeonLevel": 2,

@@ -20,17 +20,9 @@
   ],
   "behaviours": [
     {
-      "type": "lycanitestweaks:advancedFireProjectiles",
-      "projectileName": "hellfireball",
-      "tickRate": 10,
-      "impactCount": 1,
-      "sizeScale": 2.0,
-      "velocity": 0.8,
-      "aimType": "target"
-    },
-    {
       "type": "explosion",
-      "radius": 3
+      "radius": 3,
+      "lycanitestweaks:exploderCredit": "attacker"
     },
     {
       "type": "placeBlocks",

@@ -71,8 +71,8 @@
     "geovore"
   ],
   "peaceful": false,
-  "summonable": false,
-  "tameable": false,
+  "summonable": true,
+  "tameable": true,
   "mountable": false,
   "summonCost": 6,
   "dungeonLevel": 2,

@@ -66,6 +66,34 @@
       "effectTarget": "target",
       "effectDuration": 80,
       "effectStrength": 3
+    },
+    {
+      "featureType": "projectile",
+      "levelMin": 3,
+      "projectileName": "doomfireball",
+      "projectileTrigger": "primary",
+      "projectilePattern": "simple",
+      "cooldown": 20,
+      "count": 16,
+      "bonusDamage": 0,
+      "lycanitestweaks:requiresLastHitTarget": true,
+      "lycanitestweaks:attackRangedBehaviours": [
+        {
+          "type": "lycanitestweaks:statsOverride",
+          "weight": 0
+        },
+        {
+          "type": "lycanitestweaks:homeLikeLead",
+          "pullStartDistance": 6.0,
+          "force": 0.4
+        },
+        {
+          "type": "explosion",
+          "radius": 2,
+          "mode": "none",
+          "lycanitestweaks:exploderCredit": "victim"
+        }
+      ]
     }
   ]
 }

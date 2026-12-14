@@ -22,16 +22,6 @@
   "behaviours": [
     {
       "type": "lycanitestweaks:advancedFireProjectiles",
-      "projectileName": "devilstar",
-      "tickRate": 10,
-      "persistentCount": 1,
-      "impactCount": 0,
-      "sizeScale": 1.5,
-      "velocity": 0.9,
-      "aimType": "target"
-    },
-    {
-      "type": "lycanitestweaks:advancedFireProjectiles",
       "projectileName": "demonicspark",
       "tickRate": -1,
       "impactCount": 1,

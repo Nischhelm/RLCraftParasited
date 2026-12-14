@@ -6,7 +6,7 @@
   ],
   "entityClass": "com.lycanitesmobs.core.entity.creature.EntityWildkin",
   "modelClass": "com.lycanitesmobs.client.model.creature.ModelWildkin",
-  "loadDefault": true,
+  "loadDefault": false,
   "enabled": true,
   "spawning": {
     "enabled": true,
@@ -82,7 +82,7 @@
     "frugivore"
   ],
   "peaceful": false,
-  "summonable": false,
+  "summonable": true,
   "tameable": true,
   "mountable": false,
   "summonCost": 6,
