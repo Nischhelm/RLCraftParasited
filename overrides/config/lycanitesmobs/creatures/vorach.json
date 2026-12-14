@@ -81,7 +81,7 @@
   ],
   "peaceful": false,
   "summonable": true,
-  "tameable": false,
+  "tameable": true,
   "mountable": false,
   "summonCost": 6,
   "dungeonLevel": 2,

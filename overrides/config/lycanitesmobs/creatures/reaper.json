@@ -69,7 +69,7 @@
   "element": "phase",
   "peaceful": false,
   "summonable": true,
-  "tameable": false,
+  "tameable": true,
   "mountable": false,
   "summonCost": 4,
   "dungeonLevel": 1,

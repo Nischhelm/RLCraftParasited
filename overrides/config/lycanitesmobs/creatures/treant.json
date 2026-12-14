@@ -6,7 +6,7 @@
   ],
   "entityClass": "com.lycanitesmobs.core.entity.creature.EntityTreant",
   "modelClass": "com.lycanitesmobs.client.model.creature.ModelTreant",
-  "loadDefault": true,
+  "loadDefault": false,
   "enabled": true,
   "spawning": {
     "enabled": true,
@@ -77,8 +77,8 @@
     "frugivore"
   ],
   "peaceful": false,
-  "summonable": false,
-  "tameable": false,
+  "summonable": true,
+  "tameable": true,
   "mountable": false,
   "summonCost": 6,
   "dungeonLevel": 3,

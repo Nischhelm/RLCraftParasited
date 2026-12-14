@@ -6,7 +6,7 @@
   ],
   "entityClass": "com.lycanitesmobs.core.entity.creature.EntityGrell",
   "modelClass": "com.lycanitesmobs.client.model.creature.ModelGrell",
-  "loadDefault": true,
+  "loadDefault": false,
   "enabled": true,
   "spawning": {
     "enabled": true,
@@ -77,7 +77,7 @@
     "insectivore"
   ],
   "peaceful": false,
-  "summonable": false,
+  "summonable": true,
   "tameable": true,
   "mountable": true,
   "summonCost": 2,

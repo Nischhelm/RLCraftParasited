@@ -88,7 +88,7 @@
     "fungivore"
   ],
   "peaceful": false,
-  "summonable": false,
+  "summonable": true,
   "tameable": true,
   "mountable": true,
   "summonCost": 6,
