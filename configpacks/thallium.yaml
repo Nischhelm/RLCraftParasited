@@ -28,21 +28,21 @@ patches:
     description: "mod-director disables an already downloaded OptiFine and deletes mods replaced by Thallium/Voxtavium/VintageFix/Alfheim (particleculling, EntityCulling, RenderLib, ChunkAnimator, FancyBlockParticles, FoamFix, Phosphor, OptifineCITPatch)"
 
   - type: file_download
-    url: "https://codeberg.org/landon9999/thallium-relauncher/releases/download/v1.0-RC_1/%21%21%21%21thalliumrelauncher-v1.0%20-%20RC%201.jar"
-    sha256: 9a197b1c316f021e1da2665d011c01933dfc4cb4d37b17bd1f99c0bff7376818
-    destination: "mods/!!!!thalliumrelauncher-v1.0 - RC 1.jar"
+    url: "https://codeberg.org/landon9999/thallium-relauncher/releases/download/v1.1/%21%21%21%21thalliumrelauncher-v1.1.jar"
+    sha256:
+    destination: "mods/!!!!thalliumrelauncher-v1.1.jar"
     description: "Thallium Relauncher"
 
   - type: file_download
-    url: "https://codeberg.org/landon9999/thallium-fixes/releases/download/v0.5/ThalliumFixes-0.5.jar"
-    sha256: d50b02b495cca2170acd8dddb56c2b4b9f416ccdd4db2727c62f0e61bb0189b6
-    destination: mods/ThalliumFixes-0.5.jar
+    url: "https://codeberg.org/landon9999/thallium-fixes/releases/download/v1.0/ThalliumFixes-v1.0.jar"
+    sha256:
+    destination: mods/ThalliumFixes-1.0.jar
     description: "ThalliumFixes"
 
   - type: file_download
-    url: "https://codeberg.org/landon9999/Voxtavium/releases/download/v1.0-RC_2/voxtavium-forge-1.12.2-v1.0%20-%20RC%202.jar"
-    sha256: 74f37483c5b8a7efb32dfd95f5b04bfee7143f33a9dd8dc2106d85cd961e826a
-    destination: "mods/voxtavium-forge-1.12.2-v1.0 - RC 2.jar"
+    url: "https://codeberg.org/landon9999/Voxtavium/releases/download/v1.0/voxtavium-forge-1.12.2-v1.0.jar"
+    sha256:
+    destination: "mods/voxtavium-forge-1.12.2-v1.0.jar"
     description: "Voxtavium (replaces OptiFine)"
 
   - type: file_download
