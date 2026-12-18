@@ -223,7 +223,7 @@
     {"projectID": 960756, "fileID": 5548826, "required": true, "fileName": "FMB_Textures"},
     {"projectID": 968474, "fileID": 10090517, "required": true, "fileName": "00FermiumBooter-1.7.1"},
     {"projectID": 970462, "fileID": 9141185, "required": true, "fileName": "RLFoliage-MC1.12-2.5.4"},
-    {"projectID": 971247, "fileID": 7741058, "required": true, "fileName": "fermiumasm-5.31"},
+    {"projectID": 971247, "fileID": 10366274, "required": true, "fileName": "fermiumasm-5.32"},
     {"projectID": 978970, "fileID": 6439484, "required": true, "fileName": "BoatDeleteBegone-1.1.2"},
     {"projectID": 986403, "fileID": 7617490, "required": true, "fileName": "THH 6.2"},
     {"projectID": 990148, "fileID": 6000766, "required": true, "fileName": "RLD_Textures"},
