@@ -3965,6 +3965,9 @@ patches:
       general.Cherry On 1.12.2:
         B:"Fix Clientside call (MixinToggle)": true
         B:"Fix RTG Biome Registration (MixinToggle)": true
+      general.Minecraft.Client Mod Disconnect Messages (MixinToggle):
+        S:"Sorry, this is not Dregora...": null
+        S:"Sorry, this is Dregora...": [-openterraingenerator, -dregorarl, -underneath, +ruins, +rtg]
 
   - type: cfg_patch
     file: config/sereneseasons/seasons.cfg
