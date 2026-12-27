@@ -3315,46 +3315,6 @@ patches:
         renderThresholdMedium: 0.01
 
   - type: cfg_patch
-    file: config/somanyenchantments.cfg
-    description: "TODO: Describe what changes in somanyenchantments.cfg"
-    changes:
-      general.miscellaneous:
-        S:"Potion Blacklist":
-          add:
-            - champions:injured
-            - champions:jailed
-            - champions:plague
-            - defiledlands:bleeding
-            - defiledlands:vulnerability
-            - lycanitesmobs:bleed
-            - lycanitesmobs:fear
-            - lycanitesmobs:lifeleak
-            - lycanitesmobs:paralysis
-            - lycanitesmobs:penetration
-            - lycanitesmobs:plague
-            - lycanitesmobs:smited
-            - lycanitesmobs:smouldering
-            - minecraft:blindness
-            - minecraft:instant_damage
-            - minecraft:levitation
-            - minecraft:nausea
-            - minecraft:poison
-            - minecraft:slowness
-            - minecraft:weakness
-            - minecraft:wither
-            - mujmajnkraftsbettersurvival:dispel
-            - mujmajnkraftsbettersurvival:stun
-            - potioncore:broken_armor
-            - potioncore:broken_magic_shield
-            - potioncore:dispel
-            - potioncore:drown
-            - potioncore:explode
-            - potioncore:fire
-            - potioncore:launch
-            - potioncore:lightning
-            - potioncore:vulnerable
-
-  - type: cfg_patch
     file: config/quark.cfg
     description: "TODO: Describe what changes in quark.cfg"
     changes:
