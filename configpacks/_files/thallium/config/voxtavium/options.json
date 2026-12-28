@@ -13,7 +13,7 @@
     "use_smooth_sky": true,
     "cloud_height_offset": 0,
     "terrain_fog": true,
-    "terrain_fog_distance": 0,
+    "terrain_fog_distance_reduction": 0,
     "use_fast_cloud_cache": true,
     "preserve_modded_fluid_materials": true,
     "use_provider_shader_dimensions": true
@@ -73,6 +73,7 @@
     "use_fast_entity_render_shaders": true,
     "use_shader_item_tangents": true,
     "emissive_texture_mode": "BOTH",
+    "entity_emissive_mode": "BRIGHT",
     "use_shader_fancy_leaves": true,
     "use_shadow_beam_suppression": true,
     "use_flat_occlusion_traversal": true,
