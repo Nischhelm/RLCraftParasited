@@ -52,3 +52,24 @@ ignore:
 
   - projectID: 622862
     reason: "Next version of contentcreator introduced ParticleCustom which complains in chat on dedicated servers"
+
+  - projectID: 74246
+    reason: "DLDungeons changed its code so many asm/mixins conflict now"
+
+  - projectID: 231347
+    reason: "MoBends is in some kinda alpha"
+
+  - projectID: 627630
+    reason: "Waiting for artsy to rename anim emis srp back to its normal name"
+
+  - projectID: 1590477
+    reason: "idk if ill update enchantertools, would give another mb dependency through expanded events"
+
+  - projectID: 307806
+    reason: "orelib and dynsurr get new updates, will have to check them out soon"
+
+  - projectID: 821596
+    reason: "not updating DregRL until at least a few months after release of dreg 1.2.0"
+
+  - projectID: 980576
+    reason: "not updating Underneath until at least a few months after release of dreg 1.2.0"
