@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Starts the server when the Thallium configpack is installed (works from any folder). The normal
-# server_start.sh can't start it: Thallium needs Java 21+ and its own launcher jar, which this script
+# server_start.sh can't start it: Thallium needs Java 25+ and its own launcher jar, which this script
 # extracts from the Thallium Relauncher in mods/ on every start.
-# Uses the 'java' on your PATH, or the one in JAVA, e.g. JAVA=/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# Uses the 'java' on your PATH, or the one in JAVA, e.g. JAVA=/usr/lib/jvm/java-25-openjdk-amd64/bin/java
 # Adjust -Xms/-Xmx to whatever RAM you actually want to give it. Default 6 GB
 set -e
 
@@ -13,8 +13,8 @@ JAVA="${JAVA:-java}"
 FORGE_VERSION="1.12.2-14.23.5.2860"
 
 java_major=$("$JAVA" -XshowSettings:properties -version 2>&1 | sed -n 's/^ *java.specification.version = //p' | sed 's/^1\.//')
-if [ -z "$java_major" ] || [ "$java_major" -lt 21 ]; then
-  echo "Thallium needs Java 21 or newer, '$JAVA' is Java ${java_major:-unknown}. Set JAVA to a Java 21+ java binary."
+if [ -z "$java_major" ] || [ "$java_major" -lt 25 ]; then
+  echo "Thallium needs Java 25 or newer, '$JAVA' is Java ${java_major:-unknown}. Set JAVA to a Java 25+ java binary."
   exit 1
 fi
 
@@ -37,7 +37,7 @@ done
 python3 - "$relauncher" <<'EOF'
 import sys, zipfile
 with zipfile.ZipFile(sys.argv[1]) as z, open("thallium-server.jar", "wb") as out:
-    out.write(z.read("me/eigenraven/lwjgl3ify/relauncher/forgePatches.zip"))
+    out.write(z.read("META-INF/libraries/thallium-forge-patches.jar"))
 EOF
 
 exec "$JAVA" \

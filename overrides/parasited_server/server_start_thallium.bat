@@ -1,8 +1,8 @@
 @echo off
 rem Starts the server when the Thallium configpack is installed (works from any folder). The normal
-rem start can't start it: Thallium needs Java 21+ and its own launcher jar, which this script
+rem start can't start it: Thallium needs Java 25+ and its own launcher jar, which this script
 rem extracts from the Thallium Relauncher in mods\ on every start.
-rem Uses the 'java' on your PATH, or the one in JAVA, e.g. set "JAVA=C:\Program Files\Java\jdk-21\bin\java.exe"
+rem Uses the 'java' on your PATH, or the one in JAVA, e.g. set "JAVA=C:\Program Files\Java\jdk-25\bin\java.exe"
 rem Adjust -Xms/-Xmx to whatever RAM you actually want to give it. Default 6 GB
 setlocal
 
@@ -19,7 +19,7 @@ del "%TEMP%\thallium_java_version.txt" 2> nul
 if defined JAVA_MAJOR set "JAVA_MAJOR=%JAVA_MAJOR: =%"
 if not defined JAVA_MAJOR goto :oldjava
 if "%JAVA_MAJOR:~0,2%"=="1." goto :oldjava
-if %JAVA_MAJOR% LSS 21 goto :oldjava
+if %JAVA_MAJOR% LSS 25 goto :oldjava
 
 if not exist "forge-%FORGE_VERSION%.jar" goto :noforge
 if not exist "minecraft_server.1.12.2.jar" goto :noforge
@@ -38,7 +38,7 @@ for %%f in (mods\voxtavium*.jar) do (
 )
 
 del thallium-server.jar 2> nul
-powershell -NoProfile -Command "Add-Type -AssemblyName System.IO.Compression.FileSystem; $z = [IO.Compression.ZipFile]::OpenRead($env:RELAUNCHER); try { [IO.Compression.ZipFileExtensions]::ExtractToFile($z.GetEntry('me/eigenraven/lwjgl3ify/relauncher/forgePatches.zip'), (Join-Path (Get-Location) 'thallium-server.jar'), $true) } finally { $z.Dispose() }"
+powershell -NoProfile -Command "Add-Type -AssemblyName System.IO.Compression.FileSystem; $z = [IO.Compression.ZipFile]::OpenRead($env:RELAUNCHER); try { [IO.Compression.ZipFileExtensions]::ExtractToFile($z.GetEntry('META-INF/libraries/thallium-forge-patches.jar'), (Join-Path (Get-Location) 'thallium-server.jar'), $true) } finally { $z.Dispose() }"
 if not exist thallium-server.jar (
   echo Could not extract the Thallium launcher jar from %RELAUNCHER%
   goto :end
@@ -93,7 +93,7 @@ if not exist thallium-server.jar (
 goto :end
 
 :oldjava
-echo Thallium needs Java 21 or newer, '%JAVA%' is Java %JAVA_MAJOR%. Set JAVA to a Java 21+ java.exe.
+echo Thallium needs Java 25 or newer, '%JAVA%' is Java %JAVA_MAJOR%. Set JAVA to a Java 25+ java.exe.
 goto :end
 
 :noforge
