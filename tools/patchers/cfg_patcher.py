@@ -68,6 +68,22 @@ class CfgPatcher:
         return lines
 
     @staticmethod
+    def _list_end(lines: list, start: int) -> int:
+        """Index of the > closing the list whose first content line is lines[start], skipping nested lists."""
+        depth = 0
+        i = start
+        while i < len(lines):
+            stripped = lines[i].strip()
+            if stripped.endswith('<'):
+                depth += 1
+            elif stripped == '>':
+                if depth == 0:
+                    return i
+                depth -= 1
+            i += 1
+        return i
+
+    @staticmethod
     def _split_objects(lines: list) -> list:
         """Split the content lines of an object list into one list of lines per object."""
         objects = []
@@ -155,10 +171,9 @@ class CfgPatcher:
                 current_section = '.'.join(section_stack)
                 if not (section_stack and list_key in changes.get(current_section, {})):
                     result.append(line)
-                    i += 1
-                    while i < len(lines) and lines[i].strip() != '>':
-                        result.append(lines[i])
-                        i += 1
+                    end = self._list_end(lines, i + 1)
+                    result.extend(lines[i + 1:end])
+                    i = end
                     if i < len(lines):
                         result.append(lines[i])
                         i += 1
@@ -238,6 +253,11 @@ class CfgPatcher:
                         applied_keys[current_section] = set()
                     applied_keys[current_section].add(full_key)
 
+                    # None removes the whole list (e.g. from a map)
+                    if new_values is None:
+                        i = self._list_end(lines, i + 1) + 1
+                        continue
+
                     # Check if this is the new add/remove/replace format
                     if self._is_list_op(new_values):
                         # New format - apply operations to existing list
@@ -247,14 +267,12 @@ class CfgPatcher:
                         # Read old list values (keep the indent of the existing items)
                         old_values = []
                         item_indent = self._indent(line) + '    '
-                        i += 1
-                        old_lines = []
-                        while i < len(lines) and not re.match(r'^\s*>\s*$', lines[i].strip()):
-                            if not old_values:
-                                item_indent = self._indent(lines[i])
-                            old_lines.append(lines[i])
-                            old_values.append(lines[i].strip())
-                            i += 1
+                        end = self._list_end(lines, i + 1)
+                        old_lines = lines[i + 1:end]
+                        old_values = [l.strip() for l in old_lines]
+                        if old_lines:
+                            item_indent = self._indent(old_lines[0])
+                        i = end
 
                         if full_key.startswith('C:') or (old_values and old_values[0] == '{'):
                             result.extend(self._apply_object_list_ops(old_lines, new_values, item_indent))
@@ -309,11 +327,10 @@ class CfgPatcher:
 
                         # Skip old list content until we find the closing > (keep the indent of the existing items)
                         item_indent = self._indent(line) + '    '
-                        i += 1
-                        if i < len(lines) and not re.match(r'^\s*>\s*$', lines[i].strip()):
-                            item_indent = self._indent(lines[i])
-                        while i < len(lines) and not re.match(r'^\s*>\s*$', lines[i].strip()):
-                            i += 1
+                        end = self._list_end(lines, i + 1)
+                        if end > i + 1:
+                            item_indent = self._indent(lines[i + 1])
+                        i = end
 
                         # Add new list values (dict items become { key=value } objects)
                         for value in new_values:
