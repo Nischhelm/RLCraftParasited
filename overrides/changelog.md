@@ -1,3 +1,77 @@
+--- Dec XX 2026 ---
+
+Mods
+    Added Mimic Tooth Necklace by nanonaitor
+        mimics can drop teeth, each tooth on the necklace gives +0.4% mimic chance, up to +4% at 10 teeth
+    Updated Better End with a bunch of fixes from various forks
+        crystal and painted mountains now have actual mountains, with aurora crystals on the crystal ones
+        megalakes now have lakes, sulphur springs, dragon graveyards and smaragdant caves got their missing decorations
+        better end wooden doors can now be crafted
+        end fish, cubozoas and silk moths now drop items
+        fixed infusion rituals for enchanted books giving books without an enchantment
+        fixed respawning the ender dragon stacking new pillars on top of the old ones
+    Updated NischiTweaker
+        nether portals now remember which portal they lead to, no more ending up at a different one on the way back
+        re-enabled Lost Cities blood moons
+        fixed turtles and crabs endlessly spawning on beaches
+        fixed toggled sprint not working with Aqua Acrobatics
+        fixed Inspirations glass trapdoors dropping items that don't stack
+        joining a server with the wrong pack (Parasited, Dregora) now tells you so
+    Updated SRPMixins
+        mining a root core now keeps calling parasites to it until you stop for a while
+        blocked lures now tell which phase they need
+        fixed lag spikes from One Mind when other mods stop parasites from targeting
+    Updated LycanitesTweaks (thanks cdstk!)
+        bosses now punish hitting them from the air or through walls, and power up while nobody is fighting them
+        boss immunity frames now count per attacker, so groups and pets can all deal damage
+        boss arenas now generate on a grid, sneak while using the soulkey to place them where you stand
+        apollyon claw and wraith skull can now shoot doomfireballs at the target of your soulbound pets
+        nerfed Hellfire Cannon and Devil Gatling Gun when using free ammo (e.g. infinity)
+        fixed bow enchantments not working on charges
+    Updated Electroblob's Wizardry
+        shrine artefacts and random spell books now lean towards ones you don't have yet
+        wizards now circle their target, have casting animations and dig themselves out when walled in
+        wild ice wraiths now only spawn in the dark and drop xp and sometimes an icy crystal
+        fixed slowed or poisoned mobs freezing in place
+        fixed summons losing their owner when saved while the caster is offline
+    Updated MindPalaces
+        added Dream Journals (paper + feather + ink sac), hold one while traveling to visit the mind palace of whoever crafted it. 
+            the old mindpalaces dream with system is op only now (configurable).
+        fixed Comforts and blood moons sometimes stopping you from leaving by sleeping
+        allows extending MP with wall and room upgrades
+            MPs now start with reduced y height (3 instead of 5)
+            battletower golems have a 20% chance to drop a wall upgrade, blight golems also have a 33% chance to drop a room upgrade (configurable in parasited.cfg)
+    Updated Toggle Sneak & Sprint
+        no longer keeps you sneaking inside GUIs by default so its less cheaty
+        disabled by default, can be enabled in its config
+    Updated worldgen_mixins, faster underground biome generation
+    Updated Defenders, Nanonaitors Arsenal, FermiumBooter, FermiumASM, CraftTweaker, Spark Unforged, PotionControl, Distinct Damage Descriptions, Everything Nunchaku
+
+Config
+    More RLCombat attack, mining and sprinting animations, swing sounds and sweep particles by default, 
+        disable them if you dont like them >:(
+    Most Lycanites mobs that could only be summoned or only be tamed can now do both, except fusions (im scared)
+    Rune: Magical Blessing now only applies a selected list of negative effects
+    Doubled the mimic chance from luck (+0.2% per luck)
+    Fixed witches throwing nonexistent potions
+    Removed tipped arrow mobs getting nonexistent potions
+    Removed unused coffee and grounded potions
+
+Resourcepacks
+    Updated RL Animated and RLCraft 3D Mushrooms -> 3D Mushrooms needs change in options.txt if you have your own (hopefully the last time)
+
+Scripts
+    Locks smelt into 3 nuggets (or diamond coins) again, to make steel less accessible ig
+
+Dregora
+    added cf instance logo for dregora too now
+    removed all fixed trades from port city whiteshirts, except mending. this had been done for normal parasited previously, just parity
+    fixed haste description missing in JEI
+    JEI no longer shows special status effects that don't exist
+
+Configpacks
+    Thallium: updated Thallium Relauncher (1.3), ThalliumFixes (1.1) and Voxtavium (1.2.2)
+
 --- Dec 13 2026 ---
 
 New performance update by Landon. Uses new java and some newer mods
