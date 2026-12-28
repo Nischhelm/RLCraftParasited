@@ -56,6 +56,7 @@ Config
     Fixed witches throwing nonexistent potions
     Removed tipped arrow mobs getting nonexistent potions
     Removed unused coffee and grounded potions
+    Disabled mixins for mods or versions we don't have, fewer errors in the log on startup
 
 Resourcepacks
     Updated RL Animated and RLCraft 3D Mushrooms -> 3D Mushrooms needs change in options.txt if you have your own (hopefully the last time)
