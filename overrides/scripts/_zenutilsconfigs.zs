@@ -38,6 +38,10 @@ ConfigUtils.named("parasited")
         .doubleValue("potencyIncrease", 0.02).displayName("Potency Increase").comment("Spell potency increase per Magic Expert level. Stacks with the Magic Damage skill. 0.02=+2%").add()
         .doubleValue("summonHealthIncrease", 0.05).displayName("Summon Health Increase").comment("Wizardry summon max health increase per Magic Expert level. 0.05=+5%").add()
 .add()
+.category("mindpalaces")
+        .rangedDouble("golemWallUpgradeChance", 0.2, 0.0, 1.0).sliding().displayName("Golem Wall Upgrade Chance").comment("Chance for battletower golems to drop a mind palace wall upgrade. 0.2=20%").add()
+        .rangedDouble("blightGolemRoomUpgradeChance", 0.33, 0.0, 1.0).sliding().displayName("Blight Golem Room Upgrade Chance").comment("Chance for blight battletower golems to additionally drop a mind palace room upgrade. 0.33=33%").add()
+.add()
 .stringValues("championFiveBooks",
         "somanyenchantments:supremesharpness",
         "somanyenchantments:supremesmite",
