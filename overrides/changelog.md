@@ -1,4 +1,6 @@
---- Dec 29 2026 ---
+--- Dec 29 2026 #2 ---
+
+Same as #1 just updated nischitweaker and togglesneak to latest:
 
 Mods
     Added Mimic Tooth Necklace by nanonaitor
