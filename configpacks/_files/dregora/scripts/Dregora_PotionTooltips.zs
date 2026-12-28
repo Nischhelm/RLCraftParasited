@@ -1,7 +1,7 @@
 import crafttweaker.potions.IPotion;
 
 // Only adds the JEI entry if the effect is registered
-function addEffect(effect as IPotion, mod as string, name as string) {
+function addEffect(effect as IPotion, mod as string, name as string) as void {
     if(isNull(effect)) return;
     val key = "rldregora.effect." + mod + "." + name;
     val title = key + ".name";
