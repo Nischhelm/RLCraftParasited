@@ -56,6 +56,8 @@ Config
     Fixed witches throwing nonexistent potions
     Removed tipped arrow mobs getting nonexistent potions
     Removed unused coffee and grounded potions
+    Fixed incompat of corpsecomplex with wearable backpacks rlcraft edition
+    Fixed eating FoodExpansion bowls deleting the whole stack
     Disabled mixins for mods or versions we don't have, fewer errors in the log on startup
 
 Resourcepacks
@@ -71,7 +73,7 @@ Dregora
     JEI no longer shows special status effects that don't exist
 
 Configpacks
-    Thallium: updated Thallium Relauncher (1.3), ThalliumFixes (1.1) and Voxtavium (1.2.2)
+    Thallium: updated Thallium Relauncher (1.3.1), ThalliumFixes (1.1) and Voxtavium (1.3)
 
 --- Dec 13 2026 ---
 
