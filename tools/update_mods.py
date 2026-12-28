@@ -5,6 +5,7 @@ CurseForge Mod Updater
 Automatically updates mod versions in manifest.json and in every
 configpacks/_files/<pack>/manifest_additions.json using the CurseForge REST API.
 Filters for Minecraft 1.12.2 + Forge only.
+Afterwards updates the Codeberg downloads in configpacks/*.yaml (see update_codeberg.py).
 
 Usage:
     python tools/update_mods.py
@@ -22,6 +23,8 @@ import requests
 import time
 import sys
 import argparse
+
+from update_codeberg import CodebergUpdater
 
 
 # CurseForge API Constants
@@ -494,7 +497,7 @@ class ModUpdater:
             if not matched:
                 print(f"No mods found matching '{self.mod_filter}'")
                 print("=" * 60)
-                sys.exit(0)
+                return
 
         if not self.verbose:
             print("Updating mods (use --verbose to see details)...")
@@ -612,6 +615,11 @@ def main():
     )
 
     updater.update_all_mods()
+
+    print()
+    codeberg_updater = CodebergUpdater(base_dir, verbose=args.verbose, mod_filter=args.mod)
+    if not codeberg_updater.update_all():
+        sys.exit(1)
 
 
 if __name__ == '__main__':
