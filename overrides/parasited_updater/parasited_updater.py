@@ -209,9 +209,14 @@ def release_info(tag=None):
     return http_json(url)
 
 
+def asset_tag(tag):
+    """The tag as it appears in asset names: GitHub replaces special characters there ('Dec29-2026#2' -> 'Dec29-2026.2')."""
+    return re.sub(r"[^A-Za-z0-9._+@-]+", ".", tag)
+
+
 def pack_choices(release):
     """Asset names '<base>.<tag>.zip' -> '<base>' (older releases: plain '<base>.zip')."""
-    tag = release["tag_name"]
+    tag = asset_tag(release["tag_name"])
     bases = []
     for asset in release["assets"]:
         name = asset["name"]
@@ -225,7 +230,7 @@ def pack_choices(release):
 def find_asset(release, base):
     tag = release["tag_name"]
     names = {a["name"] for a in release["assets"]}
-    for candidate in (f"{base}.{tag}.zip", f"{base}.zip"):
+    for candidate in (f"{base}.{asset_tag(tag)}.zip", f"{base}.{tag}.zip", f"{base}.zip"):
         if candidate in names:
             return candidate
     raise FileNotFoundError(f"Release {tag} has no asset for pack '{base}'. Available: {', '.join(sorted(names))}")
@@ -283,9 +288,9 @@ def first_run_wizard(cfg_path: Path, custom_dir: Path, tag, local_zip=None):
     mode = choose("Is this a server or a client folder?", ["server", "client"])
     if local_zip:
         release = None
-        guess = local_zip.stem.replace(" ", ".")
-        if tag and guess.endswith(f".{tag}"):
-            guess = guess[:-len(tag) - 1]
+        guess = asset_tag(local_zip.stem)
+        if tag and guess.endswith(f".{asset_tag(tag)}"):
+            guess = guess[:-len(asset_tag(tag)) - 1]
         pack = ask("Which pack is this zip? Used for later updates from GitHub (e.g. RLCraft.Parasited or Dregora.Parasited)", guess)
     else:
         release = release_info(tag)
