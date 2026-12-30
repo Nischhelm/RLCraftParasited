@@ -194,6 +194,11 @@ patches:
     description: "UnHideFlags: don't reveal hidden tooltips on Bountiful Baubles shields and amphithere armor"
 
   - type: file_add
+    source: dregora/config/aaam_biomedetectors.cfg
+    destination: config/aaam_biomedetectors.cfg
+    description: "Atlas tiles for Abyssal Rift, ravines in abyss biomes and water in BoP marshes"
+
+  - type: file_add
     source: dregora/config/cookingforblockheads.cfg
     destination: config/cookingforblockheads.cfg
     description: "Added woodhead cuisine"
