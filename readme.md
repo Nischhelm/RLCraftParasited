@@ -35,7 +35,7 @@ Noteworthy additional mods:
     - new SME (enchantment upgrading using raho drops to get to supreme)
     - EnchantmentControl (re-enchanting and simplified incompatibility groups)
     - FurnaceXPStorage (using hoppers with furnaces works and accumulates xp slowly)
-    - Indev version of Ice And Fire RLCraft Edition with my myrmex ai fix making them less stupid
+    - I&F Myrmex Fix (makes myrmex less stupid)
     - Toggle Sneak & Sprint (default disabled, recommend to use toggled sprint)
     - Simple Voice Chat (parasites can hear you if you enable this, otherwise this is for servers)
     - I&F Amphithere Addon (amphi colors, amphi gear)
