@@ -75,6 +75,12 @@ patches:
     destination: "mods/gnetum-1.4.3.jar"
     description: "Gnetum, curseforge 1220460/8095729"
 
+  - type: file_download
+    url: "https://mediafilez.forgecdn.net/files/7983/502/zume-1.2.2.jar"
+    sha256: c33b99e8976dfeb0aeb1afcc2ad8e65c7310532ae5ccc38c75317d672dc95e6f
+    destination: "mods/zume-1.2.2.jar"
+    description: "Zume (replaces OptiFine zoom), curseforge 927564/7983502"
+
   - type: file_add
     source: thallium/config/thalliumrelauncher.cfg
     destination: config/thalliumrelauncher.cfg
@@ -99,6 +105,11 @@ patches:
     source: thallium/config/gnetum.json
     destination: config/gnetum.json
     description: "Gnetum: max fps 90"
+
+  - type: file_add
+    source: thallium/config/zume.json5
+    destination: config/zume.json5
+    description: "Zume: scrolling while zoomed keeps changing the hotbar slot"
 
   - type: folder_add
     source: thallium/config/thalliumfixes
