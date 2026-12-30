@@ -169,11 +169,6 @@ patches:
     description: "Added FUR"
 
   - type: file_add
-    source: dregora/config/viraltracker.cfg
-    destination: config/viraltracker.cfg
-    description: "Added ViralTracker"
-
-  - type: file_add
     source: dregora/config/dynamictreesbop.cfg
     destination: config/dynamictreesbop.cfg
     description: "Added DynTrees BOP"
