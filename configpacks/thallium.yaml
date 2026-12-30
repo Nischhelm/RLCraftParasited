@@ -112,10 +112,21 @@ patches:
 
   - type: cfg_patch
     file: config/fermiummixins.cfg
-    description: "disable eigencraft outdated chunk data patch thalliumfixes has that too"
+    description: "disable eigencraft outdated chunk data patch thalliumfixes has that too, and fixes for the removed OptiFine and Fancy Block Particles"
     changes:
       "general.vanilla config":
         B:"MC-119971 Outdated Chunk Data Patch (Vanilla)": false
+      "general.incontrol config":
+        B:"Fix Spawn Rule Repetition (InControl/Optifine)": false
+      "general.autoreglib config":
+        B:"Slab Crash Fix (AutoRegLib/FancyBlockParticles)": false
+
+  - type: cfg_patch
+    file: config/rlmixins.cfg
+    description: "disable Chunk Animator xray patch, Chunk Animator gets removed"
+    changes:
+      "general.chunkanimator config":
+        B:"Chunk Animation XRay Patch (ChunkAnimator)": false
 
   - type: cfg_patch
     file: config/eaglemixins.cfg
