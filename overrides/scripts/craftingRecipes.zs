@@ -2184,6 +2184,12 @@ recipes.addShapeless("oreDict11", <lycanitesmobs:ashenstone> * 9, [<minecraft:ma
 recipes.addShapeless("oreDict12", <lycanitesmobs:streamcrystal>,[<lycanitesmobs:streamstone>, <ore:glowstone>]);
 recipes.addShapeless("oreDict13", <lycanitesmobs:streamstone> * 9, [<ore:stone>,<ore:stone>,<ore:stone>,<ore:stone>,<ore:gemLapis>,<ore:stone>,<ore:stone>,<ore:stone>,<ore:stone>]);
 
+recipes.removeByRecipeName("debrisbundles:bundle");
+recipes.addShaped("bundle", <debrisbundles:bundle>, [
+  [null,<minecraft:string>,null],
+  [null,<minecraft:leather>,null],
+  [<ore:ingotSteel>,<ore:ingotSteel>,<ore:ingotSteel>]]);
+
 recipes.addShaped("compacted_bones", <contenttweaker:compacted_bones>, [
   [<minecraft:bone>,<minecraft:bone>,<minecraft:bone>],
   [<minecraft:bone>,<minecraft:bone>,<minecraft:bone>],
