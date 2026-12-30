@@ -126,7 +126,7 @@ patches:
   - type: folder_add
     source: dregora/resources/contentcreator
     destination: resources/contentcreator
-    description: "various new blocks, deepslate mainly"
+    description: "reinforced concrete and iron stairs + slabs"
 
   - type: folder_add
     source: dregora/resources/dregora_menu_05
@@ -466,20 +466,20 @@ patches:
             - biomesoplenty:sapling_1:6=reskillable:farming|8
             - biomesoplenty:sapling_1:7=reskillable:farming|8
             - biomesoplenty:sapling_2:*=reskillable:farming|8
-            - contenttweaker:deepslate_boron_ore=reskillable:mining|16
-            - contenttweaker:deepslate_copper_ore=reskillable:mining|2
-            - contenttweaker:deepslate_crystal_ore=reskillable:mining|4,reskillable:magic|4
-            - contenttweaker:deepslate_diamond_ore=reskillable:mining|8
-            - contenttweaker:deepslate_emerald_ore=reskillable:mining|8
-            - contenttweaker:deepslate_gold_ore=reskillable:mining|2,reskillable:magic|2
-            - contenttweaker:deepslate_iron_ore=reskillable:mining|4
-            - contenttweaker:deepslate_lapis_ore=reskillable:mining|4,reskillable:magic|4
-            - contenttweaker:deepslate_lead_ore=reskillable:mining|4
-            - contenttweaker:deepslate_lithium_ore=reskillable:mining|16
-            - contenttweaker:deepslate_redstone_ore=reskillable:mining|6
-            - contenttweaker:deepslate_silver_ore=reskillable:mining|2,reskillable:magic|2
-            - contenttweaker:deepslate_thorium_ore=reskillable:mining|6
-            - contenttweaker:deepslate_uranium_ore=reskillable:mining|8
+            - eaglemixins:deepslate_boron_ore=reskillable:mining|16
+            - eaglemixins:deepslate_copper_ore=reskillable:mining|2
+            - eaglemixins:deepslate_crystal_ore=reskillable:mining|4,reskillable:magic|4
+            - eaglemixins:deepslate_diamond_ore=reskillable:mining|8
+            - eaglemixins:deepslate_emerald_ore=reskillable:mining|8
+            - eaglemixins:deepslate_gold_ore=reskillable:mining|2,reskillable:magic|2
+            - eaglemixins:deepslate_iron_ore=reskillable:mining|4
+            - eaglemixins:deepslate_lapis_ore=reskillable:mining|4,reskillable:magic|4
+            - eaglemixins:deepslate_lead_ore=reskillable:mining|4
+            - eaglemixins:deepslate_lithium_ore=reskillable:mining|16
+            - eaglemixins:deepslate_redstone_ore=reskillable:mining|6
+            - eaglemixins:deepslate_silver_ore=reskillable:mining|2,reskillable:magic|2
+            - eaglemixins:deepslate_thorium_ore=reskillable:mining|6
+            - eaglemixins:deepslate_uranium_ore=reskillable:mining|8
             - dynamictreesbop:bambooseed=reskillable:farming|8
             - dynamictreesbop:darkpoplarseed=reskillable:farming|8
             - dynamictreesbop:ebonyseed=reskillable:farming|8
@@ -1792,7 +1792,7 @@ patches:
             - biomesoplenty:white_sandstone_stairs
             - biomesoplenty:wood_slab_0
             - biomesoplenty:wood_slab_1
-            - contenttweaker:*deepslate*
+            - eaglemixins:*deepslate*
             - contenttweaker:biohazard_block
             - contenttweaker:iron_plate_reinforced
             - contenttweaker:iron_plate_rust_reinforced
@@ -1876,7 +1876,7 @@ patches:
             - biomesoplenty:white_sandstone_stairs
             - biomesoplenty:wood_slab_0
             - biomesoplenty:wood_slab_1
-            - contenttweaker:*deepslate*
+            - eaglemixins:*deepslate*
             - contenttweaker:biohazard_block
             - contenttweaker:iron_plate_reinforced
             - contenttweaker:iron_plate_rust_reinforced
@@ -1960,7 +1960,7 @@ patches:
             - biomesoplenty:white_sandstone_stairs
             - biomesoplenty:wood_slab_0
             - biomesoplenty:wood_slab_1
-            - contenttweaker:*deepslate*
+            - eaglemixins:*deepslate*
             - contenttweaker:biohazard_block
             - contenttweaker:iron_plate_reinforced
             - contenttweaker:iron_plate_rust_reinforced
@@ -2044,7 +2044,7 @@ patches:
             - contenttweaker:status_effect
         S:level6_entries:
           add:
-            - contenttweaker:deepslate_copper_ore
+            - eaglemixins:deepslate_copper_ore
         S:level7_entries:
           add:
             - biomesoplenty:chunk
@@ -2064,7 +2064,7 @@ patches:
             - biomesoplenty:biome_finder
             - biomesoplenty:crystal_shard
             - biomesoplenty:terrestrial_artifact
-            - contenttweaker:deepslate_crystal_ore
+            - eaglemixins:deepslate_crystal_ore
             - variedcommodities:cleaver
             - variedcommodities:crowbar
             - variedcommodities:hammer
@@ -2087,8 +2087,8 @@ patches:
             - biomesoplenty:gem
             - biomesoplenty:gem_block
             - biomesoplenty:gem_ore
-            - contenttweaker:deepslate_diamond_ore
-            - contenttweaker:deepslate_emerald_ore
+            - eaglemixins:deepslate_diamond_ore
+            - eaglemixins:deepslate_emerald_ore
         S:level12_entries:
           add:
             - "@dynamictreesbop"
@@ -2121,11 +2121,11 @@ patches:
             - contenttweaker:rlmusic_bliss
         S:level16_entries:
         - "@nuclearcraft"
-        - contenttweaker:deepslate_lead_ore
-        - contenttweaker:deepslate_thorium_ore
-        - contenttweaker:deepslate_uranium_ore
-        - contenttweaker:deepslate_boron_ore
-        - contenttweaker:deepslate_lithium_ore
+        - eaglemixins:deepslate_lead_ore
+        - eaglemixins:deepslate_thorium_ore
+        - eaglemixins:deepslate_uranium_ore
+        - eaglemixins:deepslate_boron_ore
+        - eaglemixins:deepslate_lithium_ore
         S:level17_entries:
         - "@cookingforblockheads"
         - minecraft:spider_eye
@@ -2906,7 +2906,6 @@ patches:
             - potioncore:launch
             - potioncore:launch
       general.srparasites options:
-        B:"Modify Parasite Loot": true
         S:"Parasite full loot-drop enabler":
           add:
             - Corrupted Carrier
@@ -4742,11 +4741,11 @@ patches:
       world_biome:
         S:"Biome Blocks BlackList":
           add:
-            - contenttweaker:deepslate_boron_ore
-            - contenttweaker:deepslate_lead_ore
-            - contenttweaker:deepslate_lithium_ore
-            - contenttweaker:deepslate_thorium_ore
-            - contenttweaker:deepslate_uranium_ore
+            - eaglemixins:deepslate_boron_ore
+            - eaglemixins:deepslate_lead_ore
+            - eaglemixins:deepslate_lithium_ore
+            - eaglemixins:deepslate_thorium_ore
+            - eaglemixins:deepslate_uranium_ore
             - contenttweaker:iron_plate_reinforced
             - contenttweaker:iron_plate_rust_reinforced
             - contenttweaker:iron_plate_slab_reinforced
@@ -7214,32 +7213,9 @@ patches:
     changes:
       add:
         block.contenttweaker.biohazard_block.name: "Biohazard Warning"
-        block.contenttweaker.chiseled_deepslate.name: "Chiseled Deepslate"
-        block.contenttweaker.cobbled_deepslate.name: "Cobbled Deepslate"
         block.contenttweaker.concrete_slab_reinforced.name: "Reinforced Concrete Double Slab"
-        block.contenttweaker.cracked_deepslate_bricks.name: "Deepslate Cracked Bricks"
-        block.contenttweaker.cracked_deepslate_tiles.name: "Deepslate Cracked Tiles"
-        block.contenttweaker.deepslate.name: "Deepslate"
-        block.contenttweaker.deepslate_boron_ore.name: "Deepslate Boron Ore"
-        block.contenttweaker.deepslate_bricks.name: "Deepslate Bricks"
-        block.contenttweaker.deepslate_coal_ore.name: "Deepslate Coal Ore"
-        block.contenttweaker.deepslate_copper_ore.name: "Deepslate Copper Ore"
-        block.contenttweaker.deepslate_crystal_ore.name: "Deepslate Heart Crystal Ore"
-        block.contenttweaker.deepslate_diamond_ore.name: "Deepslate Diamond Ore"
-        block.contenttweaker.deepslate_emerald_ore.name: "Deepslate Emerald Ore"
-        block.contenttweaker.deepslate_gold_ore.name: "Deepslate Gold Ore"
-        block.contenttweaker.deepslate_iron_ore.name: "Deepslate Iron Ore"
-        block.contenttweaker.deepslate_lapis_ore.name: "Deepslate Lapis Ore"
-        block.contenttweaker.deepslate_lead_ore.name: "Deepslate Lead Ore"
-        block.contenttweaker.deepslate_lithium_ore.name: "Deepslate Lithium Ore"
-        block.contenttweaker.deepslate_redstone_ore.name: "Deepslate Redstone Ore"
-        block.contenttweaker.deepslate_silver_ore.name: "Deepslate Silver Ore"
-        block.contenttweaker.deepslate_thorium_ore.name: "Deepslate Thorium Ore"
-        block.contenttweaker.deepslate_tiles.name: "Deepslate Tiles"
-        block.contenttweaker.deepslate_uranium_ore.name: "Deepslate Uranium Ore"
         block.contenttweaker.iron_plate_reinforced.name: "Reinforced Iron Plate"
         block.contenttweaker.iron_plate_rust_reinforced.name: "Reinforced Rusty Iron Plate"
-        block.contenttweaker.polished_deepslate.name: "Polished Deepslate"
         block.contenttweaker.radiation_block.name: "Radiation Warning"
         block.contenttweaker.reinforced_concrete.name: "Reinforced Concrete"
         block.contenttweaker.reinforced_concrete_danger.name: "Hazard Block"
@@ -7258,32 +7234,9 @@ patches:
         item.contenttweaker.shelter_special_item.name: "Registered Fallout Shelter"
         item.contenttweaker.status_effect.name: "Status Effect"
         tile.contenttweaker.biohazard_block.name: "Biohazard Warning"
-        tile.contenttweaker.chiseled_deepslate.name: "Chiseled Deepslate"
-        tile.contenttweaker.cobbled_deepslate.name: "Cobbled Deepslate"
         tile.contenttweaker.concrete_slab_reinforced.name: "Reinforced Concrete Double Slab"
-        tile.contenttweaker.cracked_deepslate_bricks.name: "Deepslate Cracked Bricks"
-        tile.contenttweaker.cracked_deepslate_tiles.name: "Deepslate Cracked Tiles"
-        tile.contenttweaker.deepslate.name: "Deepslate"
-        tile.contenttweaker.deepslate_boron_ore.name: "Deepslate Boron Ore"
-        tile.contenttweaker.deepslate_bricks.name: "Deepslate Bricks"
-        tile.contenttweaker.deepslate_coal_ore.name: "Deepslate Coal Ore"
-        tile.contenttweaker.deepslate_copper_ore.name: "Deepslate Copper Ore"
-        tile.contenttweaker.deepslate_crystal_ore.name: "Deepslate Heart Crystal Ore"
-        tile.contenttweaker.deepslate_diamond_ore.name: "Deepslate Diamond Ore"
-        tile.contenttweaker.deepslate_emerald_ore.name: "Deepslate Emerald Ore"
-        tile.contenttweaker.deepslate_gold_ore.name: "Deepslate Gold Ore"
-        tile.contenttweaker.deepslate_iron_ore.name: "Deepslate Iron Ore"
-        tile.contenttweaker.deepslate_lapis_ore.name: "Deepslate Lapis Ore"
-        tile.contenttweaker.deepslate_lead_ore.name: "Deepslate Lead Ore"
-        tile.contenttweaker.deepslate_lithium_ore.name: "Deepslate Lithium Ore"
-        tile.contenttweaker.deepslate_redstone_ore.name: "Deepslate Redstone Ore"
-        tile.contenttweaker.deepslate_silver_ore.name: "Deepslate Silver Ore"
-        tile.contenttweaker.deepslate_thorium_ore.name: "Deepslate Thorium Ore"
-        tile.contenttweaker.deepslate_tiles.name: "Deepslate Tiles"
-        tile.contenttweaker.deepslate_uranium_ore.name: "Deepslate Uranium Ore"
         tile.contenttweaker.iron_plate_reinforced.name: "Reinforced Iron Plate"
         tile.contenttweaker.iron_plate_rust_reinforced.name: "Reinforced Rusty Iron Plate"
-        tile.contenttweaker.polished_deepslate.name: "Polished Deepslate"
         tile.contenttweaker.radiation_block.name: "Radiation Warning"
         tile.contenttweaker.reinforced_concrete.name: "Reinforced Concrete"
         tile.contenttweaker.reinforced_concrete_danger.name: "Hazard Block"

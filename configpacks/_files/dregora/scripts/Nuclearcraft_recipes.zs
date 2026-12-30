@@ -437,11 +437,11 @@ recipes.remove(<nuclearcraft:lithium_ion_battery_elite>);
 <nuclearcraft:ore:5>.addTooltip(game.localize("rldregora.nuclearcraft:ore:5.tooltip", "en_us"));
 <nuclearcraft:ore:6>.addTooltip(game.localize("rldregora.nuclearcraft:ore:6.tooltip", "en_us"));
 
-<contenttweaker:deepslate_lead_ore>.addTooltip(game.localize("rldregora.deepslate_lead.tooltip", "en_us"));
-<contenttweaker:deepslate_thorium_ore>.addTooltip(game.localize("rldregora.deepslate_thorium.tooltip", "en_us"));
-<contenttweaker:deepslate_uranium_ore>.addTooltip(game.localize("rldregora.deepslate_uranium.tooltip", "en_us"));
-<contenttweaker:deepslate_boron_ore>.addTooltip(game.localize("rldregora.deepslate_boron.tooltip", "en_us"));
-<contenttweaker:deepslate_lithium_ore>.addTooltip(game.localize("rldregora.deepslate_lithium.tooltip", "en_us"));
+<eaglemixins:deepslate_lead_ore>.addTooltip(game.localize("rldregora.deepslate_lead.tooltip", "en_us"));
+<eaglemixins:deepslate_thorium_ore>.addTooltip(game.localize("rldregora.deepslate_thorium.tooltip", "en_us"));
+<eaglemixins:deepslate_uranium_ore>.addTooltip(game.localize("rldregora.deepslate_uranium.tooltip", "en_us"));
+<eaglemixins:deepslate_boron_ore>.addTooltip(game.localize("rldregora.deepslate_boron.tooltip", "en_us"));
+<eaglemixins:deepslate_lithium_ore>.addTooltip(game.localize("rldregora.deepslate_lithium.tooltip", "en_us"));
 
 //Misc
 <nuclearcraft:rad_shielding:0>.addTooltip(game.localize("rldregora.nuclearcraft:rad_shielding:0.tooltip", "en_us"));
