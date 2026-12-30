@@ -1,0 +1,86 @@
+{
+	"url": [
+		{
+			"url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/B1kyfoUZ/ComplementaryUnbound_r5.9.3.zip",
+			"fileName": "ComplementaryUnbound_r5.9.3.zip",
+			"folder": "shaderpacks",
+			"metadata": {
+				"side": "CLIENT",
+				"hash": {
+					"SHA-256": "98ac741dee294d2a3c82d153349148c3bb7fb688c30eb3b49c3b9ac37e968c5a"
+				}
+			},
+			"installationPolicy": {
+				"continueOnFailedDownload": true,
+				"name": "Complementary Unbound",
+				"description": "Shader by EminGT"
+			}
+		},
+		{
+			"url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
+			"fileName": "BSL_v10.1.8.zip",
+			"folder": "shaderpacks",
+			"metadata": {
+				"side": "CLIENT",
+				"hash": {
+					"SHA-256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5"
+				}
+			},
+			"installationPolicy": {
+				"continueOnFailedDownload": true,
+				"name": "BSL",
+				"description": "Shader by Capt Tatsu"
+			}
+		},
+		{
+			"url": "https://cdn.modrinth.com/data/N1BIOvQX/versions/fgt6eoLP/Sildur%27s%20Basic%20Shaders%20v2.7%20Fancy.zip",
+			"fileName": "Sildur's Basic Shaders v2.7 Fancy.zip",
+			"folder": "shaderpacks",
+			"metadata": {
+				"side": "CLIENT",
+				"hash": {
+					"SHA-256": "984b22d5b3d657b3c064ec0476bb67e903fced4536e894e4e28daf3e03ac7c74"
+				}
+			},
+			"installationPolicy": {
+				"continueOnFailedDownload": true,
+				"name": "Sildur's Basic Shaders",
+				"description": "Shader by Sildur"
+			}
+		},
+		{
+			"url": "https://cdn.modrinth.com/data/LTvf5Tji/versions/ChU59bMQ/%C2%A7lE-LITE%20shaders%205.1.3.zip",
+			"fileName": "E-LITE shaders 5.1.3.zip",
+			"folder": "shaderpacks",
+			"metadata": {
+				"side": "CLIENT",
+				"hash": {
+					"SHA-256": "c24b2667da2ee81d47608e266e7651f4a4cc776cbd79fbe37c1ef5595a4fa43f"
+				}
+			},
+			"installationPolicy": {
+				"continueOnFailedDownload": true,
+				"name": "E-LITE",
+				"description": "Edit of the MakeUp - Ultra Fast shader"
+			}
+		},
+		{
+			"url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
+			"fileName": "ComplementaryReimagined_r5.9.3.zip",
+			"folder": "shaderpacks",
+			"metadata": {
+				"side": "CLIENT",
+				"hash": {
+					"SHA-256": "fed6c879e732cf7fc7bc6570ebb1def43235aa7e96f62859fbdbdbfa0b484b38"
+				}
+			},
+			"installationPolicy": {
+				"continueOnFailedDownload": true,
+				"optionalKey": "$",
+				"selectedByDefault": false,
+				"name": "Complementary Reimagined",
+				"description": "Optional: Shader by EminGT"
+			}
+		}
+	]
+}
