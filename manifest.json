@@ -180,6 +180,7 @@
     {"projectID": 463826, "fileID": 9619241, "required": true, "fileName": "Atlas-Lib-1.12.2-1.1.12"},
     {"projectID": 489807, "fileID": 3334528, "required": true, "fileName": "Lum.1.12.2"},
     {"projectID": 494559, "fileID": 4442257, "required": true, "fileName": "CollisionDamage-1.2.2"},
+    {"projectID": 508933, "fileID": 10567549, "required": true, "fileName": "DistantHorizons-3.5.0-1.12.2-forge"},
     {"projectID": 513857, "fileID": 3739783, "required": true, "fileName": "oauth-1.06.4"},
     {"projectID": 517821, "fileID": 7581879, "required": true, "fileName": "AnimEmis_InF_SW_Blue_9"},
     {"projectID": 522574, "fileID": 7523020, "required": true, "fileName": "ShieldBreak-1.2.3"},
