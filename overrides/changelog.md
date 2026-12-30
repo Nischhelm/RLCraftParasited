@@ -45,7 +45,7 @@ Config
         Complementary Reimagined by EminGT is optional
 
 Dregora
-    Updated Underneath, fixes for structures and their loot
+    Updated Underneath to 2.0.2, fixes for structures and their loot
     ViralTracker now only shows hits over 32 damage instead of 15
     Deepslate is now added by EagleMixins, existing deepslate gets converted
     Strongholds are now in different places, in existing worlds eyes of ender lead to the new ones
