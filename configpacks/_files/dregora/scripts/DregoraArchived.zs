@@ -11,6 +11,7 @@
 /*
 
 
+//needs #modloaded ctintegration (isBaubleEquipped)
 //silver has issue: - Dregora.zs Only checks bauble slots while setbonus mod will include mainhand and offhand
     if(isNull(event.player.nbt.ForgeData.SkippedSilverDebuffs)){
 
@@ -118,6 +119,7 @@ function addPotionEffectSleeping(player as IPlayer, effectLevel as int){
 
 }
 
+//needs #modloaded crafttweakerutils (canSeeSky)
 // Sleeping script (spawn stuff and give debuff if player sleeps under open sky & in darkness
 events.onPlayerSleepInBed(function(event as PlayerSleepInBedEvent){
 
