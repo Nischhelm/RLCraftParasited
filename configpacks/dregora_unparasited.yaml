@@ -31,39 +31,19 @@ patches:
           remove:
             - -1;-1;-100
             - 0;0;0
-            - 111;7;599999999
+            - 111;7;499999999
             - 1;3;1800
           add:
             - -1;-2;-20000
             - 0;-2;0
             - 111;11;1799999999
             - 1;-2;-20000
-            - 3;8;500000000
         I:"Evolution Phases Point Gain Blacklist":
           add:
             - -1
             - 1
             - 111
-        I:"Evolution Phases Point Loss Blacklist":
-          add:
-            - 3
         I:"Phase Parasites Ignore Sunlight": 0
-        S:"Evolution Parasite Lock List":
-          remove:
-            - 0;4;pri_vermin
-            - 111;8;anc_dreadnaut
-            - 111;8;anc_overlord
-            - 111;8;beckon_sii
-            - 111;8;beckon_siii
-            - 111;8;beckon_siv
-            - 111;8;bogle
-            - 111;8;bomber_heavy
-            - 111;8;carrier_colony
-            - 111;8;dispatcher_sii
-            - 111;8;dispatcher_siii
-            - 111;8;dispatcher_siv
-            - 111;8;haunter
-            - 111;8;wraith
       reinforcement_system:
         I:"Reinforcement System Block Revert Stage": 3
         S:"Reinforcement System Infestation Spawning Beckons": 0.0
