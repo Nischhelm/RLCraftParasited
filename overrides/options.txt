@@ -210,6 +210,7 @@ key_key.carbon_config.dep:0
 key_Open Skill GUI:21
 key_key.switchbow.switchup:0
 key_key.switchbow.switchdown:0
+key_key.iceoptimizer.toggle_optimizations:0
 soundCategory_master:0.50993377
 soundCategory_music:0.0
 soundCategory_record:1.0

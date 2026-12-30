@@ -330,6 +330,19 @@ patches:
         B:"Use Dregora Recipes": true
 
   - type: cfg_patch
+    file: config/ice-optimizer.cfg
+    description: "Enable OTG and NuclearCraft optimizations"
+    changes:
+      general.settings:
+        B:nuclearcraftRadiationSnapshot: true
+        B:otgBiomeArrayClear: true
+        B:otgBo4WriteSuppression: true
+        B:otgConfigParser: true
+        B:otgIsleIndex: true
+        B:otgObjectPreparation: true
+        B:otgSynchronousFileCache: true
+
+  - type: cfg_patch
     file: config/neat.cfg
     description: "Mimics shouldn't have a health bar"
     changes:
