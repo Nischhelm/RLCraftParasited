@@ -26,6 +26,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).parent))
 
 from patchers import CfgPatcher, JsonPatcher, ScriptPatcher, KeyValuePatcher, BqQuestPatcher
+from redundancy import find_redundant_entries
 
 
 @dataclass
@@ -998,6 +999,9 @@ class PackBuilder:
                     except ValueError as e:
                         print(f"  ✗ Patch {i}: {e}")
                         return False
+
+            for entry in find_redundant_entries(self, configpack_name):
+                print(f"  ⚠ WARNING: has no effect: {entry}")
 
             print(f"  ✓ Configpack is valid ({len(pack.patches)} patches)")
             return True
