@@ -36,11 +36,7 @@ patches:
     changes:
       general.server settings.race configuration.fairy.abilities.creative flight:
         B:"00. Enabled": false
-      general.server settings.race configuration.fairy.abilities.elytra flight:
-        B:"00. Enabled": false
       general.server settings.race configuration.dragon.abilities.creative flight:
-        B:"00. Enabled": false
-      general.server settings.race configuration.dragon.abilities.elytra flight:
         B:"00. Enabled": false
 
   - type: cfg_patch

@@ -2943,7 +2943,6 @@ patches:
         B:"Zombie Berians (Vanilla)": true
       general.nuclearcraft options:
         D:"Radiation Particle Threshold": 0.001
-        D:"Vertical Radiation Spread Gradient": 0.4
       general.nuclearcraft options.RadiationResistanceList:
         D:"iceandfire:firedragon": 1000.0
         D:"iceandfire:icedragon": 1000.0
@@ -3966,9 +3965,6 @@ patches:
     file: config/nischitweaker.cfg
     description: "Disable RTG mixins"
     changes:
-      general.Cherry On 1.12.2:
-        B:"Fix Clientside call (MixinToggle)": true
-        B:"Fix RTG Biome Registration (MixinToggle)": true
       general.Minecraft.Client Mod Disconnect Messages (MixinToggle):
         S:"Sorry, this is not Dregora...": null
         S:"Sorry, this is Dregora...": [-openterraingenerator, -dregorarl, -underneath, +ruins, +rtg]
@@ -4460,9 +4456,6 @@ patches:
     file: config/mod-director/modpack.json
     description: "Background of initial window when downloading optifine"
     changes:
-    - op: replace
-      path: /icon/path
-      value: "config/itlt/icon.png"
     - op: replace
       path: /localVersion
       value: "{{version}}"
@@ -5388,9 +5381,6 @@ patches:
     file: config/lycanitesmobs/creatures/ent.json
     description: "TODO: Describe what changes in ent.json"
     changes:
-    - op: replace
-      path: /loadDefault
-      value: false
     - op: add
       path: /spawning/biomeTags/2
       value: "-abyssal"
@@ -5529,9 +5519,6 @@ patches:
     file: config/lycanitesmobs/creatures/treant.json
     description: "TODO: Describe what changes in treant.json"
     changes:
-    - op: replace
-      path: /loadDefault
-      value: false
     - op: add
       path: /spawning/biomeTags/1
       value: "-abyssal"
