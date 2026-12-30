@@ -2195,3 +2195,5 @@ recipes.addShaped("compacted_bones", <contenttweaker:compacted_bones>, [
   [<minecraft:bone>,<minecraft:bone>,<minecraft:bone>],
   [<minecraft:bone>,<minecraft:bone>,<minecraft:bone>]]);
 recipes.addShapeless("compacted_bones_uncraft", <minecraft:bone> * 9, [<contenttweaker:compacted_bones>]);
+
+recipes.addShapeless("melon_slices", <minecraft:melon> * 9, [<ore:toolSaw>.transformDamage(1),<minecraft:melon_block>]);
