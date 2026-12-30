@@ -306,7 +306,7 @@
   "unused": [
     {"projectID": 1756708, "fileID": 10688956, "required": true, "fileName": "voxtavium-forge-1.12.2-v1.3"},
     {"projectID": 1757455, "fileID": 10689181, "required": true, "fileName": "ThalliumFixes-v1.1"},
-    {"projectID": "NA", "fileID": "NA", "required": true, "fileName": "!!!!thalliumrelauncher-v1.3.1"}
+    {"projectID": "NA", "fileID": "NA", "required": true, "fileName": "!!!!thalliumrelauncher-v1.3.2"}
   ],
   "overrides": "overrides"
 }
