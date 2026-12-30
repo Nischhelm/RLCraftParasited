@@ -22,6 +22,21 @@ patches:
         path: /installationPolicy/description
         value: "Not compatible with Thallium/Voxtavium, leave unchecked"
 
+  - type: json_patch
+    file: config/mod-director/shaders.bundle.json
+    description: "always download Complementary Reimagined, it's the default shader here"
+    changes:
+      - op: test
+        path: /url/4/fileName
+        value: "ComplementaryReimagined_r5.9.3.zip"
+      - op: remove
+        path: /url/4/installationPolicy/optionalKey
+      - op: remove
+        path: /url/4/installationPolicy/selectedByDefault
+      - op: replace
+        path: /url/4/installationPolicy/description
+        value: "Shader by EminGT"
+
   - type: file_add
     source: thallium/config/mod-director/thallium.bundle.json
     destination: config/mod-director/thallium.bundle.json
