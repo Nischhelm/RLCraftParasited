@@ -1,3 +1,70 @@
+--- Dec 30 2026 ---
+
+Mods
+    Added Debris Bundles by De6r1s
+        1.21 bundles, hold up to one stack of mixed items. crafted from string, leather and 3 steel ingots, can be dyed
+        scroll over a bundle to pick which item to take out
+        crates, tool belts and small vessels can't be put into bundles
+    Added ICE RLCraft Optimizer by 5Mr-Liu, improves fps and server performance
+        single optimizations can be turned off in ice-optimizer.cfg, the key to pause most of it is unbound by default
+        client and server need the same version
+    Added Distant Horizons by James Seibel, shows terrain far beyond your render distance
+        disabled by default as it costs performance, enable it with the new button at the top left of the options menu
+    Added ViralTracker (already in Dregora), shows hits over 32 damage in chat with attacker, viral and rage level
+        server owners: those hits are also saved to config/ViralTracker_damage_taken.txt
+    Added I&F Myrmex Fix, replaces the myrmex changes that were built into our Ice and Fire version
+        myrmex find their way through, out of and back into their hive, and no longer get stuck on corners and in entrances
+        workers bring items and babies to the right rooms, soldiers and sentinels escort and hide more often
+        queens no longer stop laying eggs after many myrmex of the hive died, royals fly away from the hive to mate
+        fixed lag from workers looking for plants in far away chunks
+        fixed getting endless gold and silver by trading ingots and nuggets
+        hives, trades, reputation and stats of each myrmex type can be changed in the config
+    Updated EagleMixins
+        fixed random loot chests giving nothing in worlds without quest loot (e.g. from the Sacrificial Amulet quest)
+        fixed not being able to hit FUR parasites latched onto you when your size is changed (e.g. Dragon Ring)
+        fixed a rare crash during structure generation
+        fixed log spam and missing outline color for glowing dropped items
+    Updated SRPMixins
+        less lag from infested areas, parasite mob caps and parasite spawning
+        parasite mob caps are no longer overshot when many spawn at once
+        fixed the End Simmermen conversion cap counting enderman heads from other dimensions
+    Updated NischiTweaker
+        added option to fully disable Distant Horizons, as if it wasn't installed
+        while it's disabled, a grayed out Distant Horizons button in the options menu lets you enable it again
+        intimidate spell now works on lycanites mobs, except bosses
+        grapple spell no longer pulls players and ender dragons
+        mobs pulled by the grapple spell now attack the caster
+    Updated worldgen_mixins, Lost Cities and Recurrent Complex villages no longer use up more and more memory in long sessions
+
+Config
+    Lycanites equipment parts can now drop with a socket, and sockets can be added to parts and equipment
+    Night Shade now drops an undead soulstone again
+    Gold mattock, saw and knife now get the gold set bonus
+    Melons can now be cut into 9 slices with a saw
+    More shaders to choose from, downloaded on first start: Complementary Unbound by EminGT, BSL by Capt Tatsu, Sildur's Basic Shaders, E-LITE
+        Complementary Reimagined by EminGT is optional
+
+Dregora
+    Updated Underneath, fixes for structures and their loot
+    ViralTracker now only shows hits over 32 damage instead of 15
+    Deepslate is now added by EagleMixins, existing deepslate gets converted
+    Strongholds are now in different places, in existing worlds eyes of ender lead to the new ones
+    Parasites now also drop loot in flower forests
+    fixed crash when living armor evolves to sentient
+    Atlas now shows the Abyssal Rift and ravines in abyss biomes with their own tiles
+    Bountiful Baubles shields and amphithere armor no longer show scrambled hidden tooltips
+    fixed server crash when a teleporter generates with no player online
+
+Configpacks
+    Thallium: added Zume, zoom with C
+    Thallium: no longer warns about missing OptiFine, Fancy Block Particles and Chunk Animator on startup
+    Thallium: now uses Complementary Unbound as default shader, the Complementary RLCraft Edit gets removed because of issues
+    Dregora Unparasited: fixed Lost Cities having two starting phases
+    All Mobs are Blight Infernal Champions: now 80% infernals and 20% champions
+
+Tools
+    Parasited updater now finds releases with special characters in the name, like Dec29-2026#2
+
 --- Dec 29 2026 #2 ---
 
 Same as #1 just updated nischitweaker and togglesneak to latest:
