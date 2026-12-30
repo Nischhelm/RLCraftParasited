@@ -18,7 +18,7 @@ patches:
     description: "Infernal"
     changes:
       general:
-        I:eliteRarity: 2
+        I:eliteRarity: 1
         I:ultraRarity: 20
         S:"Entity Blacklist": []
       "dropped items":
