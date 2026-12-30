@@ -25,7 +25,7 @@ patches:
   - type: file_add
     source: thallium/config/mod-director/thallium.bundle.json
     destination: config/mod-director/thallium.bundle.json
-    description: "mod-director disables an already downloaded OptiFine and deletes mods replaced by Thallium/Voxtavium/VintageFix/Alfheim (particleculling, EntityCulling, RenderLib, ChunkAnimator, FancyBlockParticles, FoamFix, Phosphor, OptifineCITPatch)"
+    description: "mod-director disables an already downloaded OptiFine and deletes mods replaced by Thallium/Voxtavium/VintageFix/Alfheim (particleculling, EntityCulling, RenderLib, ChunkAnimator, FancyBlockParticles, FoamFix, Phosphor, OptifineCITPatch) and the Complementary RLCraft Edit shader"
 
   - type: file_download
     url: "https://codeberg.org/landon9999/thallium-relauncher/releases/download/v1.3.1/%21%21%21%21thalliumrelauncher-v1.3.1.jar"

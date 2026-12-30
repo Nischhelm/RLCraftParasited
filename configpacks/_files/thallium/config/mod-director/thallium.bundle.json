@@ -59,6 +59,17 @@
 			"fileName": "OptifineCITPatch-1.0.5.jar",
 			"delete": true,
 			"comment": "Replaced by CIT for NBT"
+		},
+		{
+			"folder": "shaderpacks/Complementary v4.6 - RLCraft Edit v1.0",
+			"delete": true,
+			"comment": "Has issues with Voxtavium"
+		},
+		{
+			"folder": "shaderpacks",
+			"fileName": "Complementary v4.6 - RLCraft Edit v1.0.txt",
+			"delete": true,
+			"comment": "OptiFine settings of the RLCraft Edit"
 		}
 	]
 }
