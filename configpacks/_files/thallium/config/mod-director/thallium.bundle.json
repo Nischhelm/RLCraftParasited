@@ -44,18 +44,6 @@
 		},
 		{
 			"folder": "mods",
-			"fileName": "phosphor-1.12.2-0.2.6+build50-universal.jar",
-			"delete": true,
-			"comment": "Replaced by Alfheim"
-		},
-		{
-			"folder": "mods",
-			"fileName": "PhosphorCrashFix-1.12.2-1.0.0.jar",
-			"delete": true,
-			"comment": "Replaced by Alfheim"
-		},
-		{
-			"folder": "mods",
 			"fileName": "OptifineCITPatch-1.0.5.jar",
 			"delete": true,
 			"comment": "Replaced by CIT for NBT"

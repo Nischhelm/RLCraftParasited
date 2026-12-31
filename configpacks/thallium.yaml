@@ -40,7 +40,7 @@ patches:
   - type: file_add
     source: thallium/config/mod-director/thallium.bundle.json
     destination: config/mod-director/thallium.bundle.json
-    description: "mod-director disables an already downloaded OptiFine and deletes mods replaced by Thallium/Voxtavium/VintageFix/Alfheim (particleculling, EntityCulling, RenderLib, ChunkAnimator, FancyBlockParticles, FoamFix, Phosphor, OptifineCITPatch) and the Complementary RLCraft Edit shader"
+    description: "mod-director disables an already downloaded OptiFine and deletes mods replaced by Thallium/Voxtavium/VintageFix (particleculling, EntityCulling, RenderLib, ChunkAnimator, FancyBlockParticles, FoamFix, OptifineCITPatch) and the Complementary RLCraft Edit shader"
 
   - type: file_download
     url: "https://codeberg.org/landon9999/thallium-relauncher/releases/download/v1.3.2/%21%21%21%21thalliumrelauncher-v1.3.2.jar"
@@ -73,16 +73,16 @@ patches:
     description: "VintageFix (replaces FoamFix), curseforge 871198/9072529"
 
   - type: file_download
-    url: "https://mediafilez.forgecdn.net/files/7455/761/%21Red-Core-MC-1.8-1.12-0.7.1.jar"
-    sha256: 9935912816062ca46a2ecd020d813ee2dde8e6b228daec068b465eb72ea51368
-    destination: "mods/!Red-Core-MC-1.8-1.12-0.7.1.jar"
-    description: "Red Core (Alfheim dependency), curseforge 873867/7455761"
+    url: "https://mediafilez.forgecdn.net/files/2747/710/phosphor-1.12.2-0.2.6%2Bbuild50-universal.jar"
+    sha256: ed4581a7744929da8a25c19ac16a1da060312e32f46f48cf76947a720aa4c7e5
+    destination: "mods/phosphor-1.12.2-0.2.6+build50-universal.jar"
+    description: "Phosphor, same as in the base pack, for installs where an older Thallium.zip deleted it, curseforge 318255/2747710"
 
   - type: file_download
-    url: "https://mediafilez.forgecdn.net/files/6687/458/Alfheim-1.6.jar"
-    sha256: 730bb0425c97d394c86712e27f71c93069d5b95877bd54f70fc56235eeef33ef
-    destination: "mods/Alfheim-1.6.jar"
-    description: "Alfheim 1.6 (replaces Phosphor), curseforge 910715/6687458"
+    url: "https://mediafilez.forgecdn.net/files/4183/1/PhosphorCrashFix-1.12.2-1.0.0.jar"
+    sha256: 8b7c505a96f89ddcf42405fafbdeea75bd25d63cbdaa828f49ca5cd7a3e7f034
+    destination: "mods/PhosphorCrashFix-1.12.2-1.0.0.jar"
+    description: "Phosphor Crash Fix, same as in the base pack. Servers that have it reject clients without it, curseforge 739808/4183001"
 
   - type: file_download
     url: "https://mediafilez.forgecdn.net/files/8095/729/gnetum-1.4.3.jar"
