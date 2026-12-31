@@ -14,5 +14,3 @@ The Complementary RLCraft Edit gets deleted, it has issues with Voxtavium.
 Servers: start with parasited_server/server_start_thallium.sh or .bat (needs Java 25+), see parasited_server/server_readme.md
 
 Report bugs to nischhelm discord -> thallium
-
-Aware: currently only vanilla enchants show custom texture
