@@ -3039,8 +3039,12 @@ patches:
             - abyssal
       general.biomesoplenty config:
         B:"Prevent Nether Wasp Farming (BiomesOPlenty)": true
+        B:"Plant Light Check Performance (BiomesOPlenty)": true
       general.fancymenu config:
         B:"FancyMenu Server Crash (FancyMenu)": true
+      general.openterraingenerator config:
+        B:"Plant Generation Performance (OpenTerrainGenerator)": true
+        B:"Object Size Check Performance (OpenTerrainGenerator)": true
       general.reskillable config:
         S:"HungryFarmer Food Blacklist":
           add:
