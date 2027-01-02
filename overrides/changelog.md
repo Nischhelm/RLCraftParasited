@@ -1,3 +1,20 @@
+--- Jan 02 2027 ---
+
+Hotfix bc ppl complain on my monthly server
+
+Mods
+    Updated FermiumMixins, faster world generation and chunk saving, faster game start and less memory usage
+    Updated NischiTweaker, fixed anvils crashing with Thallium on clients due to ZenUtils
+    Updated SRPMixins and MindPalaces, fixed dimension names other mods had problems with
+    Updated Defenders, Mimic Tooth Necklace, I&F Myrmex Fix, EnchantmentControl
+
+Config
+    Distant Horizons no longer shows its generation progress above the hotbar, was a debug thing i left in
+
+Configpacks
+    Thallium: now uses Complementary Reimagined as default shader instead of Complementary Unbound
+    Thallium: now uses Phosphor again instead of Alfheim, fixes not being able to join servers without Thallium
+
 --- Dec 30 2026 ---
 
 Mods
